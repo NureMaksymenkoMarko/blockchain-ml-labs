@@ -1,0 +1,77 @@
+{
+  "rows": 157190,
+  "hours": 2160,
+  "accepted": 96405,
+  "declined": 60785,
+  "missing_latency": 62011,
+  "missing_accepted_latency": 1226,
+  "duplicates": 0,
+  "attempts_mean": 72.77314814814815,
+  "attempts_max": 201,
+  "latency_outliers": 3952,
+  "conversion_by_price": {
+    "0.8": 0.8009,
+    "0.9": 0.7084,
+    "1.0": 0.6099,
+    "1.1": 0.514,
+    "1.2": 0.4201
+  },
+  "peak_hour": 13,
+  "corr_price_conversion": -0.9111854767441295,
+  "train": 1195,
+  "validation": 398,
+  "test": 399,
+  "train_end": "2026-10-27 18:00:00+00:00",
+  "validation_end": "2026-11-13 08:00:00+00:00",
+  "test_start": "2026-11-13 09:00:00+00:00",
+  "scores": {
+    "Ridge": {
+      "validation": {
+        "MAE": 7.651951335212956,
+        "RMSE": 9.665960467478547,
+        "WAPE_pct": 10.392699397402254
+      },
+      "test": {
+        "MAE": 9.42387355704006,
+        "RMSE": 12.037836110125571,
+        "WAPE_pct": 12.084218888221443
+      }
+    },
+    "HistGradientBoosting": {
+      "validation": {
+        "MAE": 7.450875907091027,
+        "RMSE": 9.613023841114801,
+        "WAPE_pct": 10.11960350471686
+      },
+      "test": {
+        "MAE": 8.731941249234165,
+        "RMSE": 11.557335577786823,
+        "WAPE_pct": 11.19695513062229
+      }
+    },
+    "Seasonal naive": {
+      "validation": {
+        "MAE": 12.690954773869347,
+        "RMSE": 16.749784368221267,
+        "WAPE_pct": 17.236554736554737
+      },
+      "test": {
+        "MAE": 20.927318295739347,
+        "RMSE": 28.42736864749447,
+        "WAPE_pct": 26.8350687749068
+      }
+    }
+  },
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "mean_24",
+    "sin_h",
+    "cos_h",
+    "weekend",
+    "trend"
+  ]
+}

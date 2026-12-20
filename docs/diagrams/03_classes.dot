@@ -1,0 +1,8 @@
+digraph G { graph [bgcolor="white",pad=".15",nodesep=".35",ranksep=".4",fontname="DejaVu Sans"]; node [shape=box,style="rounded,filled",fillcolor="#edf5f8",color="#326881",fontname="DejaVu Sans",fontsize=12]; edge [color="#526776",fontname="DejaVu Sans",fontsize=10]; 
+rankdir=TB; node [shape=record,style=filled,fontsize=11];
+bill[label="{UsageBilling|+ balances : mapping(address ⇒ uint256)\l+ used : mapping(bytes32 ⇒ bool)\l+ signerEpoch : uint\l+ withdrawals : mapping\l+ paused : bool\l|+ deposit() payable\l+ requestWithdraw(amount)\l+ withdraw()\l+ settleBatch(Receipt[],clientSig[],serviceSig[])\l+ setSigner(address,bool)\l+ pause(bool)\l|Deposited, WithdrawalRequested, Withdrawn, Settled, SignerChanged, Paused\lonlyAdmin, nonReentrant, whenNotPaused\l}"];
+price[label="{DynamicPricing|+ prices : mapping(epoch ⇒ uint256)\l+ volume : mapping(address ⇒ uint)\l+ firstUse : mapping(address ⇒ uint)\l+ lastEpoch : uint\l|+ proposePrice(epoch,price,modelHash)\l+ quote(client,epoch,units)\l+ record(client,units)\l+ setOracle(address)\l|PriceUpdated, UsageRecorded, OracleChanged\lonlyOracle, onlyBilling, onlyAdmin\l}"];
+rev[label="{RevenueDistribution|+ weights : mapping(address ⇒ uint)\l+ claimable : mapping(address ⇒ uint256)\l+ providers : address[]\l|+ allocate() payable\l+ claim()\l+ setShares(address[],uint16[])\l|Allocated, Claimed, SharesChanged\lonlyBilling, onlyAdmin, nonReentrant\l}"];
+receipt[label="{Receipt (struct)|id : bytes32\lclient : address\lepoch : uint64\lunits : uint32\lmaxCharge : uint256\lvalidUntil : uint64\lissuedAt : uint64\lsignerEpoch : uint64\lresultHash : bytes32\l}"];
+bill -> price[label="1 → 1"];bill -> rev[label="1 → 1"]; bill -> receipt[label="0..50"];
+}

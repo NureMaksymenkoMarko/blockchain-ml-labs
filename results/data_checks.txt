@@ -1,0 +1,10 @@
+test_aggregate (test_data.DatasetChecks.test_aggregate) ... ok
+test_metrics_match_artifact (test_data.DatasetChecks.test_metrics_match_artifact) ... ok
+test_no_chronological_overlap (test_data.DatasetChecks.test_no_chronological_overlap) ... ok
+test_notebook_outputs (test_data.DatasetChecks.test_notebook_outputs) ... ok
+test_size_unique (test_data.DatasetChecks.test_size_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.173s
+
+OK

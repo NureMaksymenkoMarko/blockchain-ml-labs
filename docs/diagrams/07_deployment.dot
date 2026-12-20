@@ -1,0 +1,6 @@
+digraph G { graph [bgcolor="white",pad=".15",nodesep=".35",ranksep=".4",fontname="DejaVu Sans"]; node [shape=box,style="rounded,filled",fillcolor="#edf5f8",color="#326881",fontname="DejaVu Sans",fontsize=12]; edge [color="#526776",fontname="DejaVu Sans",fontsize=10]; 
+rankdir=TB; subgraph cluster_device {label="Пристрій користувача"; browser[label="Браузер React"];wallet[label="Wallet / test ETH"];browser->wallet;}
+subgraph cluster_host {label="Сервер Docker (локально / VM)"; api[label="FastAPI + ML inference"];worker[label="Oracle + relayer"];db[shape=cylinder,label="PostgreSQL volume"];model[shape=cylinder,label="Моделі / dataset"]; api->db;worker->db;worker->model;}
+subgraph cluster_net {label="Blockchain"; rpc[label="RPC HTTPS"]; net[label="Sepolia / Hardhat\n3 контракти EVM"];rpc->net;}
+browser->api[label="HTTPS"];wallet->rpc[label="signed tx"];worker->rpc[label="JSON-RPC HTTPS"];api->rpc[label="eth_call"];
+}

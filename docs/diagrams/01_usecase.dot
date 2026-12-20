@@ -1,0 +1,6 @@
+digraph G { graph [bgcolor="white",pad=".15",nodesep=".35",ranksep=".4",fontname="DejaVu Sans"]; node [shape=box,style="rounded,filled",fillcolor="#edf5f8",color="#326881",fontname="DejaVu Sans",fontsize=12]; edge [color="#526776",fontname="DejaVu Sans",fontsize=10]; 
+rankdir=LR;
+client [shape=plaintext,label="Клієнт"]; provider [shape=plaintext,label="Постачальник"]; oracle [shape=plaintext,label="Оракул"]; relayer [shape=plaintext,label="Релеєр"]; admin [shape=plaintext,label="Адміністратор"]; auditor [shape=plaintext,label="Аудитор"];
+subgraph cluster_app { label="MLPay"; style=rounded; color="#326881"; node [shape=ellipse]; top [label="Поповнити / вивести"]; use [label="Виклик ML та квитанція"]; view [label="Баланс, тариф, історія"]; earn [label="Перегляд доходу / claim"]; batch [label="Пакетне списання"]; price [label="Оновити тариф"]; config [label="Ролі, пауза, частки"]; audit [label="Перевірка подій"]; }
+client -> {top use view} [arrowhead=none]; provider -> {earn use} [arrowhead=none]; oracle -> price [arrowhead=none]; relayer -> batch [arrowhead=none]; admin -> config [arrowhead=none]; auditor -> {audit view} [arrowhead=none];
+}

@@ -1,0 +1,34 @@
+Sepolia, 20.12.2026 — витяг з фактичного журналу студента, без ключів.
+Chain ID: 11155111
+Balance before deployment: 0.05 ETH (testnet)
+DynamicPricing: 0xF64c9628a5470c58Ce90a7dad552b4634a1eb564
+  tx: 0x543b27bf53698968726dfd8f4d473956b4d62afa6c9467e793f2f2458ba521b9
+  gasUsed: 8485666; block: 12378444
+RevenueDistribution: 0xe4Fd34fFDf46870C36011De24645DeeaC43Bb448
+  tx: 0x3f38275dffdb6dd5a4feb056140515cde99e13bce6d228b9bbe0eaec2fb3f133
+  gasUsed: 6672201; block: 12378445
+UsageBilling: 0xcACE6eA697Cc00AaeAD057195e0939Aaa75fD253
+  tx: 0x275df70592d7e45ce9d92a3e6fd34db9c9e8cf18c1b8cd0a51b8e4729be60d21
+  gasUsed: 13094402; block: 12378446
+
+Депозит 1000 одиниць: 0xd10e1299a38a0b1e13d98025a20493ce10be631125efee2ada09735d21b18bef
+Пакет із 5 квитанцій: 0x0d46111a9d00b6da77560bf2dec1a1dd371cbf881f4162a2d894c25288a3dd23
+Підписане рішення оракула: 0xe3c27553c0e20b9c21bb0f4b7d459224c634dd98f35ea9cf0c68806895f5d79d
+Списання зі знижкою: 0x5bc973e493078787af4a1c049bd3c24e14252c40c56fe0189a1cd14c001a541b
+Отримання доходу provider A: 0x3dce58b7ce17f4fe45c164a2677fdd3ae5e0dc97fd0b3553d9583f5e9c6aa608
+Batch receipt count: 5; balance: 900000000000000 wei.
+Oracle epoch: 499389; transaction status: 1
+Decision: price 1100000000000 wei; demand 150; oracleEpoch 1
+modelVersion: 0xd2a0be87f4501070be2f15b2fd18f3a22471c08def916c465def4d039571f62d
+inputHash: 0x0ca0f9c4bb2195a168f0c6e767dbb7497fe7516804d25fe8dcd0e8ee5984db63
+Original file: true
+Modified file: false
+Volume discount BPS: 500
+Receipt state: 2
+Compiled 17 Solidity files successfully (evm target: cancun).
+Successfully verified contract DynamicPricing on the block explorer.
+https://sepolia.etherscan.io/address/0xF64c9628a5470c58Ce90a7dad552b4634a1eb564#code
+Successfully verified contract RevenueDistribution on the block explorer.
+https://sepolia.etherscan.io/address/0xe4Fd34fFDf46870C36011De24645DeeaC43Bb448#code
+Successfully verified contract UsageBilling on the block explorer.
+https://sepolia.etherscan.io/address/0xcACE6eA697Cc00AaeAD057195e0939Aaa75fD253#code

@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> mlpay-lab2@1.0.0 integrity
+> hardhat run scripts/integrity.cjs
+
+Oracle signed decision 499389 1100000000000 0x0ca0f9c4bb2195a168f0c6e767dbb7497fe7516804d25fe8dcd0e8ee5984db63 0xe7432bcf55c2b4f285a3a8bc4bd93e337eb881f010bf2e9ee8f07508d571617f
+Original file: PASS; modified file: REJECTED

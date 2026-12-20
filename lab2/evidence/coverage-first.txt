@@ -1,0 +1,126 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Version
+=======
+> solidity-coverage: v0.8.14
+
+Instrumenting for coverage...
+=============================
+
+> DynamicPricing.sol
+> RevenueDistribution.sol
+> UsageBilling.sol
+
+Coverage skipped for:
+=====================
+
+> bench/GasBench.sol
+
+Compilation:
+============
+
+Compiled 16 Solidity files successfully (evm target: cancun).
+
+Network Info
+============
+> HardhatEVM: v2.26.3
+> network:    hardhat
+
+
+
+  MLPay: three-contract integration
+    DynamicPricing
+      ✔ initial price and epoch
+      ✔ stores signed model evidence and emits event
+      ✔ only oracle can propose
+      ✔ rejects forged oracle signature
+      ✔ rejects malformed oracle signature
+      ✔ rejects proposals while paused, resumes
+      ✔ rejects current epoch
+      ✔ rejects distant epoch
+      ✔ rejects duplicate epoch
+      ✔ rejects too low absolute price
+      ✔ rejects too high absolute price
+      ✔ rejects too high step
+      ✔ rejects too low step
+      ✔ rejects missing model version
+      ✔ rejects missing input hash
+      ✔ future checkpoint does not change current price; historical search (57ms)
+      ✔ rotate oracle and attestor, old signature invalid
+      ✔ oracle rotation disallows zero and nonadmin
+      ✔ cannot bind twice
+      ✔ quote rejects zero units and distant epoch
+      ✔ only billing records usage
+      ✔ only admin pauses
+    RevenueDistribution
+      ✔ initial shares
+      ✔ rejects allocation from client
+      ✔ cannot bind twice
+      ✔ no unearned claims
+      ✔ rejects nonadmin shares
+      ✔ invalid shares: empty
+      ✔ invalid shares: mismatch
+      ✔ invalid shares: wrong sum
+      ✔ invalid shares: zero
+      ✔ invalid shares: zero share
+      ✔ invalid shares: duplicate
+      ✔ invalid shares: too many
+      ✔ allocation, claim, no double claim (57ms)
+      ✔ shares update prospective only (97ms)
+    UsageBilling and state machine
+      ✔ deposit and event, liabilities
+      ✔ zero deposit
+      ✔ admin pause and resume
+      ✔ only admin can manage roles and pause
+      ✔ reject zero role addresses
+      ✔ relayer can be revoked
+      ✔ unauthorized registration and settle
+      ✔ register -> settle and events (70ms)
+      ✔ unregistered receipt can be atomically registered and settled (57ms)
+      ✔ rejects repeat registration
+      ✔ rejects forged digest for registered ID (42ms)
+      ✔ rejects settled replay (50ms)
+      ✔ rejects unknown expiry
+      ✔ register -> expired after deadline only (61ms)
+      ✔ rejects settled -> expired (52ms)
+      ✔ expired unregistered receipt
+      ✔ invalid receipt: zero id
+      ✔ invalid receipt: zero client
+      ✔ invalid receipt: zero units
+      ✔ invalid receipt: zero max
+      ✔ invalid receipt: zero hash
+      ✔ rejects future issuance
+      ✔ rejects wrong epoch
+      ✔ rejects far deadline
+      ✔ rejects deadline before issue
+      ✔ rejects malformed client signature
+      ✔ rejects wrong client signer
+      ✔ rejects wrong service signer
+      ✔ rejects modified signed payload
+      ✔ signer epoch invalidation
+      ✔ rejects empty, mismatched and >50 batches
+      ✔ rejects exceeded maxCharge
+      ✔ rejects insufficient balance
+      ✔ batch failure rolls back valid first debit (90ms)
+      ✔ withdraw: zero, excessive, absent, duplicate, early
+      ✔ withdraw after delay even paused
+      ✔ pending withdrawal accepts prior receipt, rejects new issuance (55ms)
+      ✔ zero remaining refund emits zero without reverting (49ms)
+      ✔ volume and time loyalty discounts, tariff historical (86ms)
+      ✔ fuzz deterministic batches preserve three invariants (764ms)
+
+
+  76 passing (6s)
+
+--------------------------|----------|----------|----------|----------|----------------|
+File                      |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
+--------------------------|----------|----------|----------|----------|----------------|
+ contracts/               |      100 |    85.78 |      100 |      100 |                |
+  DynamicPricing.sol      |      100 |    84.38 |      100 |      100 |                |
+  RevenueDistribution.sol |      100 |       80 |      100 |      100 |                |
+  UsageBilling.sol        |      100 |     88.6 |      100 |      100 |                |
+--------------------------|----------|----------|----------|----------|----------------|
+All files                 |      100 |    85.78 |      100 |      100 |                |
+--------------------------|----------|----------|----------|----------|----------------|
+
+> Istanbul reports written to ./coverage/ and ./coverage.json

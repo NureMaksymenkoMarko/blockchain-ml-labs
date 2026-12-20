@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.2,nodesep=.3,ranksep=.4];
+ node [shape=record,fontname="DejaVu Sans",fontsize=12,style=filled,fillcolor="#edf3f5",color="#42616a"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#42616a"];
+ B [label="{UsageBilling|admin; pricing; revenue\lbalances; totalBalances\lreceipts; withdrawals; signerEpoch\lpaused; relayers; serviceSigners\l|deposit(); requestWithdraw(); withdraw()\lregisterReceipt(); expireReceipt(); settleBatch()\lsetSigner(); setRelayer(); pause()\l|Deposited, ReceiptRegistered, Settled, ReceiptExpired\lWithdrawalRequested, Withdrawn, SignerChanged\l}"];
+ P [label="{DynamicPricing|admin; oracle; attestor; oracleEpoch\lbilling; checkpoints; decisions; loyalty\l|bindBilling(); setOracle(); pause()\lproposePrice(); priceAt(); quote(); record()\l|PriceUpdated, UsageRecorded, OracleChanged\l}"];
+ R [label="{RevenueDistribution|admin; billing; providers; shares\lclaimable; totalClaimable\l|bindBilling(); setShares(); allocate(); claim()\l|SharesChanged, Allocated, Claimed\l}"];
+ B -> P [label="1 • immutable\nquote, record"]; B -> R [label="1 • immutable\nallocate"];
+ {rank=same;P;R}
+}

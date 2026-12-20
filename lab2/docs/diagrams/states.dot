@@ -1,0 +1,7 @@
+digraph G {
+ graph [rankdir=LR,bgcolor=white,pad=.25,nodesep=.45,ranksep=.5];
+ node [shape=box,style="rounded,filled",fillcolor="#e8f1f2",fontname="DejaVu Sans",fontsize=13,color="#42616a"];
+ edge [fontname="DejaVu Sans",fontsize=11,color="#42616a"];
+ N [label="None\n0"]; R [label="Registered\n1"]; S [label="Settled\n2",peripheries=2,fillcolor="#d9ead3"]; E [label="Expired\n3",peripheries=2,fillcolor="#f4dfdc"];
+ N -> R [label="registerReceipt\nабо settleBatch"]; R -> S [label="settleBatch\nпомилки → revert"]; R -> E [label="expireReceipt\nпісля validUntil"];
+}

@@ -1,0 +1,188 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> mlpay-lab2@1.0.0 gas
+> hardhat run scripts/gas.cjs
+
+Seed: deposit 1000 units 0x03d820897224e0135c1b2a66e1c02eae708386aaea1c6ecbf7835131571abd32
+Batch settled: 0x5a3151b16b5f8f6f63473db1346b401ed0bb1990b7f4b58ff54cf0aac37a7ee1 receipt count: 5 balance: 900000000000000
+Volume discount BPS: 500
+Oracle signed decision 499391 1100000000000 0x0ca0f9c4bb2195a168f0c6e767dbb7497fe7516804d25fe8dcd0e8ee5984db63 0x20c5116a0395a02ffdde8d468dc4a234716b41de22fdb3eeef309167e70e27a1
+Original file: PASS; modified file: REJECTED
+Notification: next epoch 499391 price 1100000000000
+Time travel: volume and loyalty discount 1000
+Discounted debit: 0xa3093757a2e05b51dbca55762112db743338a48265b67c6e311e8aa8d37fd3af
+Receipt state: 2 hash verified: true
+Claim transaction: 0xdd26da49003e318d4915bad1582e5bba32f74293249f3b0adc3efece829d5435
+Scenario gas (excludes deployment): 1030197 transactions: [
+  {
+    name: 'deposit',
+    hash: '0x03d820897224e0135c1b2a66e1c02eae708386aaea1c6ecbf7835131571abd32',
+    gas: '69546'
+  },
+  {
+    name: 'settleBatch five receipts;100 units',
+    hash: '0x5a3151b16b5f8f6f63473db1346b401ed0bb1990b7f4b58ff54cf0aac37a7ee1',
+    gas: '562768'
+  },
+  {
+    name: 'proposePrice',
+    hash: '0x20c5116a0395a02ffdde8d468dc4a234716b41de22fdb3eeef309167e70e27a1',
+    gas: '179518'
+  },
+  {
+    name: 'settle discounted receipt',
+    hash: '0xa3093757a2e05b51dbca55762112db743338a48265b67c6e311e8aa8d37fd3af',
+    gas: '181060'
+  },
+  {
+    name: 'claim',
+    hash: '0xdd26da49003e318d4915bad1582e5bba32f74293249f3b0adc3efece829d5435',
+    gas: '37305'
+  }
+]
+{
+  "rows": [
+    {
+      "name": "deploy pricing",
+      "gas": 1264058
+    },
+    {
+      "name": "deploy revenue",
+      "gas": 1032153
+    },
+    {
+      "name": "deploy billing",
+      "gas": 1888576
+    },
+    {
+      "name": "pricing.bindBilling",
+      "gas": 30895
+    },
+    {
+      "name": "revenue.bindBilling",
+      "gas": 47775
+    },
+    {
+      "name": "billing.setRelayer",
+      "gas": 45993
+    },
+    {
+      "name": "billing.setSigner",
+      "gas": 51045
+    },
+    {
+      "name": "billing.pause",
+      "gas": 27468
+    },
+    {
+      "name": "pricing.pause",
+      "gas": 27522
+    },
+    {
+      "name": "pricing.setOracle",
+      "gas": 33697
+    },
+    {
+      "name": "revenue.setShares",
+      "gas": 45802
+    },
+    {
+      "name": "billing.deposit",
+      "gas": 69546
+    },
+    {
+      "name": "pricing.proposePrice",
+      "gas": 179518
+    },
+    {
+      "name": "billing.registerReceipt",
+      "gas": 94616
+    },
+    {
+      "name": "billing.settleBatch (registered)",
+      "gas": 228979
+    },
+    {
+      "name": "billing.settleBatch (1 new; includes record & allocate)",
+      "gas": 183057
+    },
+    {
+      "name": "billing.settleBatch (5 new)",
+      "gas": 481569
+    },
+    {
+      "name": "billing.expireReceipt",
+      "gas": 28551
+    },
+    {
+      "name": "revenue.claim",
+      "gas": 37305
+    },
+    {
+      "name": "billing.requestWithdraw",
+      "gas": 70576
+    },
+    {
+      "name": "billing.withdraw",
+      "gas": 44432
+    }
+  ],
+  "internalCalls": [
+    {
+      "name": "pricing.quote",
+      "gas": 10283,
+      "note": "callee execution gas, excludes CALL overhead and intrinsic gas"
+    },
+    {
+      "name": "pricing.record",
+      "gas": 7885,
+      "note": "callee execution gas, excludes CALL overhead and intrinsic gas"
+    },
+    {
+      "name": "revenue.allocate",
+      "gas": 38062,
+      "note": "callee execution gas, excludes CALL overhead and intrinsic gas"
+    }
+  ],
+  "optimization": [
+    {
+      "name": "5 independent settlements vs one 5-receipt batch",
+      "before": 988472,
+      "after": 562744
+    },
+    {
+      "name": "10 wide vs packed checkpoint writes (isolated benchmark)",
+      "before": 728670,
+      "after": 508080
+    }
+  ],
+  "scenario": [
+    {
+      "name": "deposit",
+      "gas": 69546,
+      "hash": "0x03d820897224e0135c1b2a66e1c02eae708386aaea1c6ecbf7835131571abd32"
+    },
+    {
+      "name": "settleBatch five receipts;100 units",
+      "gas": 562768,
+      "hash": "0x5a3151b16b5f8f6f63473db1346b401ed0bb1990b7f4b58ff54cf0aac37a7ee1"
+    },
+    {
+      "name": "proposePrice",
+      "gas": 179518,
+      "hash": "0x20c5116a0395a02ffdde8d468dc4a234716b41de22fdb3eeef309167e70e27a1"
+    },
+    {
+      "name": "settle discounted receipt",
+      "gas": 181060,
+      "hash": "0xa3093757a2e05b51dbca55762112db743338a48265b67c6e311e8aa8d37fd3af"
+    },
+    {
+      "name": "claim",
+      "gas": 37305,
+      "hash": "0xdd26da49003e318d4915bad1582e5bba32f74293249f3b0adc3efece829d5435"
+    }
+  ],
+  "scenarioTotal": 1030197,
+  "note": "pricing.record and revenue.allocate are internal cross-contract effects measured as part of settleBatch; internalCalls separates callee execution gas, not added to scenario total"
+}

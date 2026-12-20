@@ -1,0 +1,5 @@
+const {load,deploy,roles,network,decision,submit,wait,PRICE}=require("./lib.cjs");
+const storage=require("./storage.cjs");
+async function propose(f){const data=Buffer.from(JSON.stringify({kind:"oracle-stub",demand:150,source:"synthetic"}));const h=storage.put(data);const d=await decision(f,{price:PRICE*11n/10n,inputHash:h});const rec=await wait(submit(f,d));const saved=await f.pricing.decisions(d.d.epoch,{blockTag:rec.blockNumber});console.log("Oracle signed decision",d.d.epoch.toString(),saved.price.toString(),saved.inputHash,rec.hash);if(!storage.verify(storage.get(h),saved.inputHash))throw Error("Integrity mismatch");const tampered=Buffer.concat([data,Buffer.from("!")]);if(storage.verify(tampered,saved.inputHash))throw Error("Unexpected match");console.log("Original file: PASS; modified file: REJECTED");return {d,rec};}
+if(require.main===module)(async()=>{const f=network.name==="hardhat"?await deploy(await roles()):await load();await propose(f);})().catch(e=>{console.error(e);process.exitCode=1;});
+module.exports={propose};

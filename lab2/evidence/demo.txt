@@ -1,0 +1,39 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Seed: deposit 1000 units 0x8486030c06b3882e2f1ad33a67093dcb06103c1b4f5db8e0e62442600b8eef7c
+Batch settled: 0x832980ba3f1eda61ffc332207bf1212c45153354a52b6d71cecb4543065d88d2 receipt count: 5 balance: 900000000000000
+Volume discount BPS: 500
+Oracle signed decision 499389 1100000000000 0x0ca0f9c4bb2195a168f0c6e767dbb7497fe7516804d25fe8dcd0e8ee5984db63 0x665a3a17b335d335562e6f83a72bf331f7438f26357e30961e9ccdd8cfb26ba4
+Original file: PASS; modified file: REJECTED
+Notification: next epoch 499389 price 1100000000000
+Time travel: volume and loyalty discount 1000
+Same one unit, fixed tariff vs effective tariff (wei): 900000000000 990000000000 epoch 500109 (not ML policy experiment)
+Discounted debit: 0x6c24609741d04f86b2d17689c3f414fde69a90b62a096f8ceea30b6a9a757abc
+Receipt state: 2 hash verified: true
+Claim transaction: 0xd07144e228fcb06772d3efa7c5b72b5225be2503e306521e2b8616033a62a2f4
+Scenario gas (excludes deployment): 1030221 transactions: [
+  {
+    name: 'deposit',
+    hash: '0x8486030c06b3882e2f1ad33a67093dcb06103c1b4f5db8e0e62442600b8eef7c',
+    gas: '69546'
+  },
+  {
+    name: 'settleBatch five receipts;100 units',
+    hash: '0x832980ba3f1eda61ffc332207bf1212c45153354a52b6d71cecb4543065d88d2',
+    gas: '562792'
+  },
+  {
+    name: 'proposePrice',
+    hash: '0x665a3a17b335d335562e6f83a72bf331f7438f26357e30961e9ccdd8cfb26ba4',
+    gas: '179506'
+  },
+  {
+    name: 'settle discounted receipt',
+    hash: '0x6c24609741d04f86b2d17689c3f414fde69a90b62a096f8ceea30b6a9a757abc',
+    gas: '181072'
+  },
+  {
+    name: 'claim',
+    hash: '0xd07144e228fcb06772d3efa7c5b72b5225be2503e306521e2b8616033a62a2f4',
+    gas: '37305'
+  }
+]

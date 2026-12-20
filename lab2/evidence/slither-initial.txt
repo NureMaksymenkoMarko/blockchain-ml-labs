@@ -1,0 +1,95 @@
+
+Detector: msg-value-loop
+RevenueDistribution.allocate() (contracts/RevenueDistribution.sol#43-50) use msg.value in a loop: value = msg.value * shares[i] / 10000 (contracts/RevenueDistribution.sol#47)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#msgvalue-inside-a-loop
+
+Detector: reentrancy-no-eth
+Reentrancy in UsageBilling.settleBatch(UsageBilling.Receipt[],bytes[],bytes[]) (contracts/UsageBilling.sol#113-130):
+	External calls:
+	- pricing.record(r.client,r.units) (contracts/UsageBilling.sol#126)
+	State variables written after the call(s):
+	- balances[r.client] -= charge (contracts/UsageBilling.sol#125)
+	UsageBilling.balances (contracts/UsageBilling.sol#23) can be used in cross function reentrancies:
+	- UsageBilling.balances (contracts/UsageBilling.sol#23)
+	- UsageBilling.deposit() (contracts/UsageBilling.sol#58-60)
+	- UsageBilling.requestWithdraw(uint256) (contracts/UsageBilling.sol#62-68)
+	- _register(r,digest) (contracts/UsageBilling.sol#120)
+		- entry.digest = digest (contracts/UsageBilling.sol#98)
+		- entry.validUntil = r.validUntil (contracts/UsageBilling.sol#98)
+		- entry.state = State.Registered (contracts/UsageBilling.sol#98)
+	UsageBilling.receipts (contracts/UsageBilling.sol#28) can be used in cross function reentrancies:
+	- UsageBilling._register(UsageBilling.Receipt,bytes32) (contracts/UsageBilling.sol#95-100)
+	- UsageBilling.expireReceipt(bytes32) (contracts/UsageBilling.sol#106-111)
+	- UsageBilling.receipts (contracts/UsageBilling.sol#28)
+	- UsageBilling.used(bytes32) (contracts/UsageBilling.sol#79)
+	- entry.state = State.Settled (contracts/UsageBilling.sol#125)
+	UsageBilling.receipts (contracts/UsageBilling.sol#28) can be used in cross function reentrancies:
+	- UsageBilling._register(UsageBilling.Receipt,bytes32) (contracts/UsageBilling.sol#95-100)
+	- UsageBilling.expireReceipt(bytes32) (contracts/UsageBilling.sol#106-111)
+	- UsageBilling.receipts (contracts/UsageBilling.sol#28)
+	- UsageBilling.used(bytes32) (contracts/UsageBilling.sol#79)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-2
+
+Detector: uninitialized-local
+RevenueDistribution._set(address[],uint16[]).sum (contracts/RevenueDistribution.sol#35) is a local variable never initialized
+DynamicPricing.priceAt(uint64).lo (contracts/DynamicPricing.sol#56) is a local variable never initialized
+UsageBilling.settleBatch(UsageBilling.Receipt[],bytes[],bytes[]).total (contracts/UsageBilling.sol#115) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+
+Detector: unused-return
+DynamicPricing.proposePrice(uint64,uint256,uint256,bytes32,bytes32,bytes) (contracts/DynamicPricing.sol#61-76) ignores return value by (signer,err,None) = ECDSA.tryRecover(digest,signature) (contracts/DynamicPricing.sol#71)
+UsageBilling._validate(UsageBilling.Receipt,bytes,bytes) (contracts/UsageBilling.sol#84-94) ignores return value by (c,ce,None) = ECDSA.tryRecover(digest,cs) (contracts/UsageBilling.sol#91)
+UsageBilling._validate(UsageBilling.Receipt,bytes,bytes) (contracts/UsageBilling.sol#84-94) ignores return value by (s,se,None) = ECDSA.tryRecover(digest,ss) (contracts/UsageBilling.sol#92)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
+
+Detector: calls-loop
+UsageBilling.settleBatch(UsageBilling.Receipt[],bytes[],bytes[]) (contracts/UsageBilling.sol#113-130) has external calls inside a loop: charge = pricing.quote(r.client,r.epoch,r.units) (contracts/UsageBilling.sol#122)
+UsageBilling.settleBatch(UsageBilling.Receipt[],bytes[],bytes[]) (contracts/UsageBilling.sol#113-130) has external calls inside a loop: pricing.record(r.client,r.units) (contracts/UsageBilling.sol#126)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+
+Detector: reentrancy-benign
+Reentrancy in UsageBilling.settleBatch(UsageBilling.Receipt[],bytes[],bytes[]) (contracts/UsageBilling.sol#113-130):
+	External calls:
+	- pricing.record(r.client,r.units) (contracts/UsageBilling.sol#126)
+	State variables written after the call(s):
+	- totalBalances -= total (contracts/UsageBilling.sol#128)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-3
+
+Detector: timestamp
+DynamicPricing.priceAt(uint64) (contracts/DynamicPricing.sol#55-59) uses timestamp for comparisons
+	Dangerous comparisons:
+	- checkpoints[m].epoch <= epoch (contracts/DynamicPricing.sol#57)
+DynamicPricing.proposePrice(uint64,uint256,uint256,bytes32,bytes32,bytes) (contracts/DynamicPricing.sol#61-76) uses timestamp for comparisons
+	Dangerous comparisons:
+	- epoch != currentEpoch() + 1 (contracts/DynamicPricing.sol#64)
+DynamicPricing.discountBps(address) (contracts/DynamicPricing.sol#78-82) uses timestamp for comparisons
+	Dangerous comparisons:
+	- l.firstSettled != 0 && block.timestamp >= uint256(l.firstSettled) + 2592000 (contracts/DynamicPricing.sol#80)
+DynamicPricing.quote(address,uint64,uint32) (contracts/DynamicPricing.sol#84-88) uses timestamp for comparisons
+	Dangerous comparisons:
+	- epoch > currentEpoch() + 1 (contracts/DynamicPricing.sol#86)
+UsageBilling.requestWithdraw(uint256) (contracts/UsageBilling.sol#62-68) uses timestamp for comparisons
+	Dangerous comparisons:
+	- withdrawals[msg.sender].readyAt != 0 (contracts/UsageBilling.sol#63)
+UsageBilling.withdraw() (contracts/UsageBilling.sol#70-77) uses timestamp for comparisons
+	Dangerous comparisons:
+	- w.readyAt == 0 || block.timestamp < w.readyAt (contracts/UsageBilling.sol#72)
+UsageBilling._validate(UsageBilling.Receipt,bytes,bytes) (contracts/UsageBilling.sol#84-94) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > r.validUntil (contracts/UsageBilling.sol#86)
+	- r.issuedAt > block.timestamp || r.epoch != r.issuedAt / 3600 || r.validUntil < r.issuedAt || r.validUntil > (uint256(r.epoch) + 2) * 3600 (contracts/UsageBilling.sol#87)
+	- w.readyAt != 0 && r.issuedAt > w.requestedAt (contracts/UsageBilling.sol#88)
+UsageBilling.expireReceipt(bytes32) (contracts/UsageBilling.sol#106-111) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp <= entry.validUntil (contracts/UsageBilling.sol#109)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+
+Detector: low-level-calls
+Low level call in RevenueDistribution.claim() (contracts/RevenueDistribution.sol#52-57):
+	- (ok,None) = address(msg.sender).call{value: amount}() (contracts/RevenueDistribution.sol#55)
+Low level call in UsageBilling.withdraw() (contracts/UsageBilling.sol#70-77):
+	- (ok,None) = address(msg.sender).call{value: amount}() (contracts/UsageBilling.sol#75)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+. analyzed (15 contracts with 102 detectors), 21 result(s) found
+Problem executing hardhat: npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+

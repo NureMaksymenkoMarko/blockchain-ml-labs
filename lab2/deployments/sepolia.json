@@ -1,0 +1,36 @@
+{
+  "chainId": "11155111",
+  "network": "sepolia",
+  "roles": [
+    "0x3D98e4D2C62a3bDDeCD49D1f0cAbe63dd657da30",
+    "0x54Eda78d1970120D729EA232a78f502a46219370",
+    "0xAF9d229Cd64f7dB52faEcE11854EcB606d5Ceb7b",
+    "0xd599C16001AA81a0aC44D09342b397CA43BbF35E",
+    "0x42bA4854b678b9482510dA6139bD6bee66337B74",
+    "0xadA3CF026717Ab4579BDcfc56eb0822170825e64",
+    "0xDA812E8f03fa5783AA45b69A1D3d4B0209B99cBB",
+    "0x6af306B9Af36e024D4e6b79292a78f1f6D472d00",
+    "0xD279c4f0B03A39c79C5C30b3d8eF48aBBA8C9AE9",
+    "0xba4719F9D5253b5C1baa08E1F574809CD39563EB"
+  ],
+  "contracts": {
+    "pricing": {
+      "address": "0xF64c9628a5470c58Ce90a7dad552b4634a1eb564",
+      "tx": "0x543b27bf53698968726dfd8f4d473956b4d62afa6c9467e793f2f2458ba521b9",
+      "gasUsed": "8485666",
+      "block": 12378444
+    },
+    "revenue": {
+      "address": "0xe4Fd34fFDf46870C36011De24645DeeaC43Bb448",
+      "tx": "0x3f38275dffdb6dd5a4feb056140515cde99e13bce6d228b9bbe0eaec2fb3f133",
+      "gasUsed": "6672201",
+      "block": 12378445
+    },
+    "billing": {
+      "address": "0xcACE6eA697Cc00AaeAD057195e0939Aaa75fD253",
+      "tx": "0x275df70592d7e45ce9d92a3e6fd34db9c9e8cf18c1b8cd0a51b8e4729be60d21",
+      "gasUsed": "13094402",
+      "block": 12378446
+    }
+  }
+}

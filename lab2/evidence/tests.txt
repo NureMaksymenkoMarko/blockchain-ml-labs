@@ -1,0 +1,95 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Compiled 17 Solidity files successfully (evm target: cancun).
+
+
+  MLPay: three-contract integration
+    DynamicPricing
+      ✔ initial price and epoch
+      ✔ stores signed model evidence and emits event
+      ✔ only oracle can propose
+      ✔ rejects forged oracle signature
+      ✔ rejects malformed oracle signature
+      ✔ rejects proposals while paused, resumes
+      ✔ rejects current epoch
+      ✔ rejects distant epoch
+      ✔ rejects duplicate epoch
+      ✔ rejects too low absolute price
+      ✔ rejects too high absolute price
+      ✔ rejects too high step
+      ✔ rejects too low step
+      ✔ rejects missing model version
+      ✔ rejects missing input hash
+      ✔ future checkpoint does not change current price; historical search
+      ✔ rotate oracle and attestor, old signature invalid
+      ✔ oracle rotation disallows zero and nonadmin
+      ✔ cannot bind twice
+      ✔ quote rejects zero units and distant epoch
+      ✔ only billing records usage
+      ✔ only admin pauses
+    RevenueDistribution
+      ✔ initial shares
+      ✔ rejects allocation from client
+      ✔ cannot bind twice
+      ✔ no unearned claims
+      ✔ rejects nonadmin shares
+      ✔ invalid shares: empty
+      ✔ invalid shares: mismatch
+      ✔ invalid shares: wrong sum
+      ✔ invalid shares: zero
+      ✔ invalid shares: zero share
+      ✔ invalid shares: duplicate
+      ✔ invalid shares: too many
+      ✔ allocation, claim, no double claim
+      ✔ shares update prospective only
+    UsageBilling and state machine
+      ✔ deposit and event, liabilities
+      ✔ zero deposit
+      ✔ admin pause and resume
+      ✔ only admin can manage roles and pause
+      ✔ reject zero role addresses
+      ✔ relayer can be revoked
+      ✔ unauthorized registration and settle
+      ✔ register -> settle and events
+      ✔ unregistered receipt can be atomically registered and settled
+      ✔ rejects repeat registration
+      ✔ rejects forged digest for registered ID
+      ✔ rejects settled replay
+      ✔ rejects unknown expiry
+      ✔ register -> expired after deadline only
+      ✔ rejects settled -> expired
+      ✔ expired unregistered receipt
+      ✔ invalid receipt: zero id
+      ✔ invalid receipt: zero client
+      ✔ invalid receipt: zero units
+      ✔ invalid receipt: zero max
+      ✔ invalid receipt: zero hash
+      ✔ rejects future issuance
+      ✔ rejects wrong epoch
+      ✔ rejects far deadline
+      ✔ rejects deadline before issue
+      ✔ rejects malformed client signature
+      ✔ rejects wrong client signer
+      ✔ rejects wrong service signer
+      ✔ rejects modified signed payload
+      ✔ signer epoch invalidation
+      ✔ rejects empty, mismatched and >50 batches
+      ✔ rejects exceeded maxCharge
+      ✔ rejects insufficient balance
+      ✔ batch failure rolls back valid first debit
+      ✔ withdraw: zero, excessive, absent, duplicate, early
+      ✔ withdraw after delay even paused
+      ✔ pending withdrawal accepts prior receipt, rejects new issuance
+      ✔ zero remaining refund emits zero without reverting
+      ✔ volume and time loyalty discounts, tariff historical
+      ✔ fuzz deterministic batches preserve three invariants (179ms)
+
+  Boundary and adversarial paths
+    ✔ constructor rejects zero roles and invalid dependencies
+    ✔ one-time binding rejects EOA, zero, and unauthorized caller
+    ✔ failed client refund rolls back balance and withdrawal
+    ✔ failed provider claim rolls back liabilities and zero allocation rejects
+    ✔ pricing record zero units rejected from bound billing contract
+
+
+  81 passing (3s)
+

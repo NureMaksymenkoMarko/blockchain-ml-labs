@@ -25,8 +25,13 @@ async function audit(){const events=await retry(()=>pricing.queryFilter(pricing.
 const clientAddr=a=>{if(!E.isAddress(a))error(400,'Некоректна адреса');return E.getAddress(a)};
 async function oracle(b){
  if(!['peak','normal'].includes(b.scenario))error(400,'Невідомий сценарій');
- const epoch=String(await retry(()=>pricing.currentEpoch())+1n);if(String(b.epoch)!==epoch)error(409,'Епоха змінилась, оновіть стан');
- verifyRole(dep.admin,'MLPay oracle '+dep.contracts.pricing+' '+epoch+' '+b.scenario,b.signature);
+ const requested=String(b.epoch);
+ if(!/^\d+$/.test(requested))error(400,'Некоректна епоха');
+ verifyRole(dep.admin,'MLPay oracle '+dep.contracts.pricing+' '+requested+' '+b.scenario,b.signature);
+ // Hardhat may have an old latest block after idle time. Synchronize the local chain before selecting an epoch.
+ await p.send('evm_mine',[]);
+ const epoch=String(await retry(()=>pricing.currentEpoch())+1n);
+ if(requested!==epoch)error(409,'Епоха змінилась, оновіть стан');
  const key=dep.contracts.pricing+':'+epoch;
  const row=db.prepare('SELECT * FROM jobs WHERE key=?').get(key);
  const existing=await retry(()=>pricing.decisions(epoch));
@@ -84,5 +89,6 @@ const server=http.createServer(async(req,res)=>{const url=new URL(req.url,'http:
  // Only for browser-based local test wallet. Hardhat RPC is explicitly local and never exposed externally.
  if(url.pathname==='/rpc'&&req.method==='POST'){const r=await fetch('http://127.0.0.1:8545',{method:'POST',headers:{'Content-Type':'application/json'},body:json(b)});res.writeHead(r.status,{'Content-Type':'application/json'});return res.end(await r.text())}
  const fn=endpoints[req.method+' '+url.pathname];if(!fn)error(404,'Не знайдено');send(200,await fn(b,url))
- }catch(e){const msg=e.status?e.message:e.shortMessage||'Операцію не виконано: '+e.message.slice(0,300);log('error',msg);send(e.status||400,{error:msg})}});
+ }catch(e){let decoded;for(const data of [e.data,e.info?.error?.data?.data,e.info?.error?.data]){try{if(typeof data==='string')decoded=pricing.interface.parseError(data)?.name;if(decoded)break}catch{}}
+ const msg=decoded==='BadEpoch'?'Епоха змінилась, оновіть стан':e.status?e.message:decoded?('Контракт відхилив операцію: '+decoded):e.shortMessage||'Операцію не виконано: '+e.message.slice(0,300);log('error',msg);send(decoded==='BadEpoch'?409:e.status||400,{error:msg})}});
 (async()=>{if((await p.getNetwork()).chainId!==31337n)throw Error('Local network required');if((await pricing.oracle()).toLowerCase()!==wallets.ORACLE.address.toLowerCase())throw Error('Role mismatch');server.listen(8000,'127.0.0.1',()=>console.log('MLPay: http://localhost:8000'))})().catch(e=>{console.error(e.message);process.exitCode=1});

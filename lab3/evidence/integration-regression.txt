@@ -1,0 +1,7 @@
+deposit 0xe7f2bf7b0b046f41474c7c8eefe1b619be68787594ce8f7fbab5e14e80365b08
+settled_batch 0x07cfa013bd1190a279c97fde0b40ceccce3f84792cc2b0ff9e4de0ee4bebf376
+PASS: stale epoch rejected, no decision duplicated
+oracle 0x7c88c56766da2a433e09824878cdada897dae124f183f99d52cbf038d765eca1
+settled_batch 0xd050acec415dd087fe74446da341c7060bb8ef69aede54d8120918162f752484
+claim 0xa8f64121ae6ee46b74580b61fc8cd5b19b8f1cf56c44842168a8db0b4287912d
+PASS: deposit, 5 receipts, replay reject, oracle signature/version, idempotency, integrity, tariff activation, 30d loyalty, claim

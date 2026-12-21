@@ -3,12 +3,12 @@
 Працює з наявними lab1/data/calls.csv.gz та оригінальними трьома контрактами lab2. Реальні ETH і Sepolia не використовуються: нова ізольована Hardhat 31337 з підписами EIP-712, контрактами та транзакціями. Всі маршрути й RPC доступні лише на loopback, це навчальний стенд, не production. Ніколи не додавайте .runtime або .env у Git.
 
 ## Ubuntu / WSL (у корені репозиторію)
-Node 24; Python 3.12+ з підтримуваними версіями sklearn. Для Windows користуйтеся WSL (у ЛР2 EDR блокував Windows).
+Node 24; Python 3.12 (перевірено 3.12.16). Для Windows користуйтеся WSL (у ЛР2 EDR блокував Windows).
 ```bash
 cd ~/blockchain-ml-labs
 python3 -m venv ~/.venvs/mlpay-lab3
 source ~/.venvs/mlpay-lab3/bin/activate
-python -m pip install -r lab3/requirements.txt
+python -m pip install -r lab3/requirements.txt # якщо venv створено через uv, використовуйте uv pip install -r lab3/requirements.txt
 (cd lab2 && npm ci)
 export PYTHON=python
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python lab3/ml/train.py
@@ -26,15 +26,17 @@ node lab3/start.cjs
 6. Клієнт → Тестовий гаманець → 1 виклик × 1 квитанція; 10% знижка, списання 0.99.
 7. Постачальник → Тестовий гаманець → Отримати дохід. Аудит завжди запитується з PriceUpdated events; натискання хешу показує receipt безпосередньо з RPC.
 8. Порівняння політики — offline контрфактична симуляція на синтетичних даних, а не реальні доходи.
-Зробіть скріншоти всіх кроків із хешами. Поточні evidence/integration.json і integration-test.txt містять справжні транзакції автоматичної API/RPC перевірки, не скріншоти браузера. 
+Скріншоти ручної перевірки 21.12.2026 наведено в evidence/browser; хеші транзакцій — у browser_status.txt. Окремі evidence/integration.json і integration-test.txt містять транзакції автоматичної API/RPC перевірки. 
 ## Перевірки
 На чистому запущеному стенді в іншій вкладці:
 ```bash
 node lab3/tests/api.cjs
 node lab3/tests/integration.cjs
 ```
-Після інтеграційного тесту потрібен новий start перед ручним сценарієм. Browser automation необов'язкова: tests/browser.cjs, потребує playwright і Chromium; не виконано в середовищі підготовки (chromium binary відсутній); перевірка браузера на ПК ще очікується.
+Після інтеграційного тесту потрібен новий start перед ручним сценарієм. Browser automation необов'язкова: tests/browser.cjs, потребує playwright і Chromium; не виконано в середовищі підготовки (chromium binary відсутній); ручну перевірку браузера на ПК виконано 21.12.2026.
 ## Документація
 - results/metrics.json, grid.csv, predictions.csv, 9 графіків, обидві моделі, SHA-256.
 - docs/MODEL_CARD.md, docs/API.md, діаграми.
 - evidence: фактичні журнали ML, API, інтеграції та хеші локальних транзакцій. Відтворювана модель, часові виміри залежать від машини.
+
+При переході години оракул синхронізує блок Hardhat перед визначенням епохи; UI при конфлікті оновлює стан і повторно підписує запит один раз. Регресійний тест у tests/integration.cjs перевіряє застарілу епоху перед основним сценарієм.

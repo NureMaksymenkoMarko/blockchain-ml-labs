@@ -1,0 +1,16 @@
+PASS 1 configuration and chain
+PASS 2 metrics
+PASS 3 empty audit
+PASS 4 read status
+PASS 5 bad address
+PASS 6 invalid scenario
+PASS 7 unauthorized oracle
+PASS 8 quote invalid units
+PASS 9 signed quote
+PASS 10 blob and valid integrity
+PASS 11 tamper rejected
+PASS 12 invalid settlement
+PASS 13 unknown decision
+PASS 14 malformed transaction hash
+PASS 15 unknown path
+15 passing

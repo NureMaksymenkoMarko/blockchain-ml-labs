@@ -1,0 +1,172 @@
+{
+  "deployment": {
+    "runId": "87b66140-416c-48c1-8da8-14769bfe19b0",
+    "chainId": 31337,
+    "admin": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "client": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+    "provider": "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+    "contracts": {
+      "pricing": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+      "revenue": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+      "billing": "0x0165878A594ca255338adfa4d48449f69242Eb8F"
+    },
+    "deploymentBlock": 11
+  },
+  "txs": [
+    {
+      "name": "deposit",
+      "hash": "0xe7f2bf7b0b046f41474c7c8eefe1b619be68787594ce8f7fbab5e14e80365b08",
+      "block": 12,
+      "gasUsed": "69546"
+    },
+    {
+      "name": "settled_batch",
+      "hash": "0x07cfa013bd1190a279c97fde0b40ceccce3f84792cc2b0ff9e4de0ee4bebf376",
+      "block": 13,
+      "gasUsed": "562756"
+    },
+    {
+      "name": "oracle",
+      "hash": "0x7c88c56766da2a433e09824878cdada897dae124f183f99d52cbf038d765eca1",
+      "block": 16,
+      "gasUsed": "179518"
+    },
+    {
+      "name": "settled_batch",
+      "hash": "0xd050acec415dd087fe74446da341c7060bb8ef69aede54d8120918162f752484",
+      "block": 20,
+      "gasUsed": "181048"
+    },
+    {
+      "name": "claim",
+      "hash": "0xa8f64121ae6ee46b74580b61fc8cd5b19b8f1cf56c44842168a8db0b4287912d",
+      "block": 21,
+      "gasUsed": "37305"
+    }
+  ],
+  "decision": {
+    "chain": {
+      "epoch": "499409",
+      "price": "1100000000000",
+      "demand": "169",
+      "modelVersion": "0x08dfb76861d29cd2730e8274fc14f1c73c1fd9033fc79885745ecf4f92ff86dd",
+      "inputHash": "0xb0e6d8e802da0d084f86a647a81d795507de4cc60e35e6d9a78e04cebe3d2157",
+      "tx": "0x7c88c56766da2a433e09824878cdada897dae124f183f99d52cbf038d765eca1",
+      "block": 16
+    },
+    "details": {
+      "scenario": "peak",
+      "source_hour": "2026-11-17T16:00:00+00:00",
+      "features": {
+        "lag_1": 197,
+        "lag_2": 177,
+        "lag_24": 100,
+        "lag_48": 81,
+        "lag_168": 127,
+        "mean_24": 122.70833333333333,
+        "sin_hour": -0.8660254037844384,
+        "cos_hour": -0.5000000000000004,
+        "weekend": 0,
+        "trend": 1864
+      },
+      "demand": 169,
+      "prediction": 168.98109311258966,
+      "interval": [
+        156.1,
+        186.6
+      ],
+      "interval_nominal": 90,
+      "factors": [
+        {
+          "feature": "cos_hour",
+          "value": -0.5000000000000004,
+          "delta": 18.00942851963842
+        },
+        {
+          "feature": "mean_24",
+          "value": 122.70833333333333,
+          "delta": 0.7444497870394002
+        },
+        {
+          "feature": "lag_48",
+          "value": 81,
+          "delta": 0.6714368004060134
+        },
+        {
+          "feature": "lag_1",
+          "value": 197,
+          "delta": 0
+        }
+      ],
+      "price": "1100000000000",
+      "old": "1000000000000",
+      "model": "HGB",
+      "modelVersion": "0x08dfb76861d29cd2730e8274fc14f1c73c1fd9033fc79885745ecf4f92ff86dd",
+      "estimated_dynamic": 47.77446818602772,
+      "estimated_fixed": 43.46770513141548,
+      "inputHash": "0xb0e6d8e802da0d084f86a647a81d795507de4cc60e35e6d9a78e04cebe3d2157"
+    },
+    "replayed": false
+  },
+  "final": {
+    "address": "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc",
+    "epoch": "500130",
+    "price": "1100000000000",
+    "next": "1100000000000",
+    "balance": "899010000000000",
+    "discount": "1000",
+    "claimable": "0",
+    "logs": [
+      {
+        "at": "2026-12-21T15:32:28.768Z",
+        "kind": "settled",
+        "detail": "0xd050acec415dd087fe74446da341c7060bb8ef69aede54d8120918162f752484"
+      },
+      {
+        "at": "2026-12-21T15:32:28.491Z",
+        "kind": "local_time_simulation",
+        "detail": "30"
+      },
+      {
+        "at": "2026-12-21T15:32:28.337Z",
+        "kind": "local_time_simulation",
+        "detail": "0"
+      },
+      {
+        "at": "2026-12-21T15:32:28.098Z",
+        "kind": "oracle_confirmed",
+        "detail": "0x7c88c56766da2a433e09824878cdada897dae124f183f99d52cbf038d765eca1"
+      },
+      {
+        "at": "2026-12-21T15:32:24.692Z",
+        "kind": "error",
+        "detail": "Епоха змінилась, оновіть стан"
+      },
+      {
+        "at": "2026-12-21T15:32:24.622Z",
+        "kind": "error",
+        "detail": "Квитанцію вже списано"
+      },
+      {
+        "at": "2026-12-21T15:32:24.505Z",
+        "kind": "settled",
+        "detail": "0x07cfa013bd1190a279c97fde0b40ceccce3f84792cc2b0ff9e4de0ee4bebf376"
+      },
+      {
+        "at": "2026-12-21T15:32:23.605Z",
+        "kind": "error",
+        "detail": "Не знайдено"
+      },
+      {
+        "at": "2026-12-21T15:32:23.599Z",
+        "kind": "error",
+        "detail": "Хеш"
+      },
+      {
+        "at": "2026-12-21T15:32:23.592Z",
+        "kind": "error",
+        "detail": "Дані не знайдено"
+      }
+    ]
+  }
+}

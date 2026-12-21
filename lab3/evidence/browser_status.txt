@@ -1,0 +1,1 @@
+Browser automation could not run: the Chromium binary is unavailable in the preparation environment. Manual browser verification and screenshots on the student PC are pending. API/RPC integration and all 15 API tests passed.

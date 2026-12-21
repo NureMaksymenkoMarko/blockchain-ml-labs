@@ -1,0 +1,15 @@
+digraph G{
+graph[bgcolor=white,rankdir=TB,nodesep=.5,ranksep=.6,pad=.1];
+node[shape=box style="rounded,filled" fillcolor="#e3f0ee" fontname="DejaVu Sans" fontsize=12 margin=".15,.09"];
+edge[fontname="DejaVu Sans" fontsize=10];
+Browser[label="Браузер\nклієнт / оператор / постачальник"];
+Wallet[label="Гаманець\nEIP-1193 / local RPC"]; API[label="Node API\nролі, черга, журнал"];
+ML[label="Python HGB\nпрогноз / політика"]; DB[label="SQLite\nBLOB / jobs / журнал"];
+Chain[label="Hardhat 31337\nBilling / Pricing / Revenue"];
+{rank=same; Wallet; API}
+{rank=same; Chain; ML; DB}
+Browser->Wallet[label="підпис"]; Browser->API[label="JSON"];
+Wallet->Chain[label="deposit, claim"];
+API->ML[label="predict"]; API->DB[label="Keccak / idempotency"];
+API->Chain[label="settle / oracle / events",dir=both];
+}

@@ -1,0 +1,16 @@
+Nothing to compile
+MLPay: http://localhost:8000
+error Некоректна адреса
+error Невідомий сценарій
+error Підпис не належить потрібній ролі
+error 1–100 викликів
+error Підпис клієнта недійсний
+error Дані не знайдено
+error Хеш
+error Не знайдено
+settled 0xd3154a455f24f88c01b870136b77ffccb6e169646efb84be8e18f4748194cb27
+error Квитанцію вже списано
+oracle_confirmed 0x56b88ba7732b1ed44920dd74234e2f58433c70d5e74e6479b9ab4f9433af95b4
+local_time_simulation 0
+local_time_simulation 30
+settled 0xfc04df0fe6bbb3e9cc2709f96483030827b58d8ea89d44cbafabf4d1a76a7718

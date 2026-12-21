@@ -1,0 +1,178 @@
+{
+  "seed": 13,
+  "data": {
+    "raw_rows": 157190,
+    "retained_rows": 157190,
+    "duplicates_or_invalid": 0,
+    "missing": {
+      "request_id": 0,
+      "hour_utc": 0,
+      "client_id": 0,
+      "service": 0,
+      "loyal": 0,
+      "quoted_price": 0,
+      "discount_rate": 0,
+      "effective_price": 0,
+      "accepted": 0,
+      "latency_ms": 62011
+    },
+    "hours": 2160,
+    "raw_sha256": "8eb8925d9eac02c1a03fd44728efe8d5e3572faf9611ddd1818f1c7e92c10f25"
+  },
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "mean_24",
+    "sin_hour",
+    "cos_hour",
+    "weekend",
+    "trend"
+  ],
+  "train": 1195,
+  "validation": 398,
+  "test": 399,
+  "train_end": "2026-10-27 18:00:00+00:00",
+  "validation_end": "2026-11-13 08:00:00+00:00",
+  "test_start": "2026-11-13 09:00:00+00:00",
+  "test_end": "2026-11-29 23:00:00+00:00",
+  "models": {
+    "Ridge": {
+      "train_s": 0.001327542000012727,
+      "predict_ms": 0.11683830000038142,
+      "bytes": 1002,
+      "validation_MAE": 7.513655561739633,
+      "MAE": 9.588375949668603,
+      "RMSE": 12.431102643525847,
+      "WAPE_pct": 12.295160058869302,
+      "R2": 0.8526624526762563,
+      "MAE_CI": [
+        8.325758021386541,
+        11.50858291550052
+      ]
+    },
+    "HGB": {
+      "train_s": 0.0300518669999974,
+      "predict_ms": 0.2748669899995093,
+      "bytes": 36701,
+      "validation_MAE": 7.389271384767721,
+      "MAE": 8.791623158393763,
+      "RMSE": 11.548816036985315,
+      "WAPE_pct": 11.273485152973105,
+      "R2": 0.872834571777731,
+      "MAE_CI": [
+        7.820198621527748,
+        10.218181285545313
+      ]
+    },
+    "Seasonal naive": {
+      "train_s": 0,
+      "predict_ms": 8.294500003103167e-05,
+      "bytes": 0,
+      "validation_MAE": 12.690954773869347,
+      "MAE": 20.927318295739347,
+      "RMSE": 28.42736864749447,
+      "WAPE_pct": 26.8350687749068,
+      "R2": 0.22950920580484213,
+      "MAE_CI": [
+        15.74122807017544,
+        27.806892230576437
+      ]
+    }
+  },
+  "winner": "HGB",
+  "chosen": {
+    "Ridge": {
+      "alpha": 100
+    },
+    "HGB": {
+      "max_iter": 50,
+      "max_leaf_nodes": 15
+    }
+  },
+  "interval_residual_quantiles": [
+    -12.923630371822147,
+    17.642728604314744
+  ],
+  "test_interval_coverage": 0.8245614035087719,
+  "importance": {
+    "lag_1": 8.2551910521595,
+    "lag_2": 0.9929291224353219,
+    "lag_24": -0.038748573987863286,
+    "lag_48": 0.1745809902498861,
+    "lag_168": 1.8621084218961674,
+    "mean_24": 0.25262106024197273,
+    "sin_hour": 0.20426425896165998,
+    "cos_hour": 4.391738081197801,
+    "weekend": 1.3857161656738826,
+    "trend": 0.0
+  },
+  "calibration": {
+    "prices": [
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2
+    ],
+    "ordinary": [
+      0.7672454246832473,
+      0.67742893193795,
+      0.5801896308250958,
+      0.48128028189693145,
+      0.3886695140623741
+    ],
+    "loyal": [
+      0.8746468926553672,
+      0.7815757990087164,
+      0.6794929832503395,
+      0.5841930116472546,
+      0.48909657320872274
+    ],
+    "loyal_share": 0.3059729254934381,
+    "capacity": 45
+  },
+  "policy": {
+    "dynamic": 15811.176737322829,
+    "fixed": 14842.443615371121,
+    "delta_pct": 6.526776500255438,
+    "assumption": "Expected served revenue on synthetic test arrivals; capacity 45; fixed price 1.0; both calibrated acceptance/loyalty; not actual payments"
+  },
+  "scenarios": {
+    "peak": {
+      "source_hour": "2026-11-17T16:00:00+00:00",
+      "features": {
+        "lag_1": 197.0,
+        "lag_2": 177.0,
+        "lag_24": 100.0,
+        "lag_48": 81.0,
+        "lag_168": 127.0,
+        "mean_24": 122.70833333333333,
+        "sin_hour": -0.8660254037844384,
+        "cos_hour": -0.5000000000000004,
+        "weekend": 0.0,
+        "trend": 1864.0
+      },
+      "actual_for_evaluation": 194
+    },
+    "normal": {
+      "source_hour": "2026-11-26T20:00:00+00:00",
+      "features": {
+        "lag_1": 91.0,
+        "lag_2": 99.0,
+        "lag_24": 70.0,
+        "lag_48": 52.0,
+        "lag_168": 80.0,
+        "mean_24": 82.58333333333333,
+        "sin_hour": -0.8660254037844386,
+        "cos_hour": 0.5000000000000001,
+        "weekend": 0.0,
+        "trend": 2084.0
+      },
+      "actual_for_evaluation": 64
+    }
+  },
+  "model_sha256": "0x08dfb76861d29cd2730e8274fc14f1c73c1fd9033fc79885745ecf4f92ff86dd"
+}

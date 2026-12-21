@@ -1,0 +1,1599 @@
+{
+  "rows": [
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 1,
+      "size": 1,
+      "ms": 2.2191199999999753,
+      "gas": 69546,
+      "hash": "0x3e4eef187ca145838c630df5a251abe2bc51fc5778175b93c642d588e758911b"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 8.5607040000001,
+      "gas": 266260,
+      "hash": "0x537c66e6333aa316ff4ee57f6d2c1b9591d93143a64898b4fc3d3e0b5e1c543c"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 1,
+      "size": 1,
+      "ms": 2.1743830000000344,
+      "gas": 37305,
+      "hash": "0x7513bdd7db32fd395579986c46e7f2be4f813f906a8fc06047a225343cd1d63e"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 2,
+      "size": 1,
+      "ms": 1.6081400000000485,
+      "gas": 69546,
+      "hash": "0x816c69ae97575201e456e1b120c6749a9c491fb9ad8cfc20aab8ffad3b9b1970"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 3.7680610000001025,
+      "gas": 266260,
+      "hash": "0xb9331305fbf28a57dfabab8001f8eefd5ddbe20decd821d770fbb8078212df0a"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 2,
+      "size": 1,
+      "ms": 1.2195049999999128,
+      "gas": 37305,
+      "hash": "0xd3af5d696f0447250ff294ec9243e4f406df4a57fba87cda1704e5ffe44db83e"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 3,
+      "size": 1,
+      "ms": 1.5235430000000179,
+      "gas": 69546,
+      "hash": "0xd2c92fe468419798725f3f4be2e5febaa97c54b4dbb8af2f69452cef91eee567"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 3.160927000000015,
+      "gas": 266236,
+      "hash": "0x9212d1a03aad92d202afe96147cad2256d28679e3257ed30980f2d6da88d1659"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 3,
+      "size": 1,
+      "ms": 1.281519000000003,
+      "gas": 37305,
+      "hash": "0xfba295ae76571d6afe24ebfb67a46ecc99775e4ccbee4998db62a570725a2b56"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 4,
+      "size": 1,
+      "ms": 1.5470889999999144,
+      "gas": 69546,
+      "hash": "0xd73745a4cb53b12eba488f4f9b36fdab7979e6e442ac54574955f1382e4bc110"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 8.245310000000018,
+      "gas": 266260,
+      "hash": "0x4fce198e422d9ecd2f19fa43f338218e0a1e408081eb75c2cdb4d405655be80b"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 4,
+      "size": 1,
+      "ms": 1.7400289999999359,
+      "gas": 37305,
+      "hash": "0xc07e8f60fd09149fc960a41131ecdc96483f39bb7a6adebc41e38d6c25793e02"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 5,
+      "size": 1,
+      "ms": 1.5518160000000307,
+      "gas": 69546,
+      "hash": "0x0904dfa6110d928e57cedc307feb1df4f742f191e99be2c01be8a5d8db475ee7"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 3.45026299999995,
+      "gas": 266236,
+      "hash": "0xf4d49368e6bbc435fcbe2b2a5178774c05f1ca4997c0cb71ae2b1380e44fb6d5"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 5,
+      "size": 1,
+      "ms": 1.4227620000000343,
+      "gas": 37305,
+      "hash": "0xfeb7e85fbfa1920e0bc5e35195364b2520c0c0f71ea0f6785f684877e4ba25af"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 6,
+      "size": 1,
+      "ms": 1.7418910000000096,
+      "gas": 69546,
+      "hash": "0x7dd775b756d8f11163f7f2663e0b26ac38a3f74309e7915257ae39729b241da1"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 6,
+      "size": 1,
+      "ms": 3.1947679999999536,
+      "gas": 266260,
+      "hash": "0x374d4024a7d764ca23ec2cd652f0a5fb18d9ebe879d0405a0e625f9b5e463690"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 6,
+      "size": 1,
+      "ms": 1.4917250000000877,
+      "gas": 37305,
+      "hash": "0x7ec8662383b79b802a884918aa058450185630a642c31e19f2a3a68b87d8ef88"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 7,
+      "size": 1,
+      "ms": 1.7245160000002215,
+      "gas": 69546,
+      "hash": "0x733800cbf2fec71ba2184f577c28f7348a9996f833424a0e519e87f77798e0a7"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 7,
+      "size": 1,
+      "ms": 5.40343299999995,
+      "gas": 266248,
+      "hash": "0x6824a477738b48144ebf04c7f1b08e9c393ace5d6356f9b79eac04afd71199d3"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 7,
+      "size": 1,
+      "ms": 1.4763620000001083,
+      "gas": 37305,
+      "hash": "0x60956b0c779a658e84309a16cc8f683bcc9f8fe0e27a132d3fd80acb221dfb87"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 8,
+      "size": 1,
+      "ms": 1.4123259999998936,
+      "gas": 69546,
+      "hash": "0x8e877a59c4a6531eb1c42baa30f34d429f854833a8c0bfc66929088b7e7e8777"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 8,
+      "size": 1,
+      "ms": 2.567043999999896,
+      "gas": 266248,
+      "hash": "0x179f076f503fc2ce278474bf505ac9f916070c4393095dfd2f0c1e464a0b788b"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 8,
+      "size": 1,
+      "ms": 1.0025590000000193,
+      "gas": 37305,
+      "hash": "0x1a96a7360323e700b74549d596d44a819021e363efd5e4184e5935fddcb9f85b"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 9,
+      "size": 1,
+      "ms": 1.646197999999913,
+      "gas": 69546,
+      "hash": "0x58a5d7d228e8505484c5ead6228a41ca55ab41e0694c1023ac8c36e7b385c3e0"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 9,
+      "size": 1,
+      "ms": 4.219610999999986,
+      "gas": 266260,
+      "hash": "0x9e2bd71139779066886e7da3edd63923119e93fc0aa491e0df349385ff70d0cd"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 9,
+      "size": 1,
+      "ms": 1.5775140000000647,
+      "gas": 37305,
+      "hash": "0xf12949c29ccc1db8f46e3d8b1aeade20e33f72fd49447cd22e100a54fd843419"
+    },
+    {
+      "group": "latency",
+      "op": "deposit",
+      "rep": 10,
+      "size": 1,
+      "ms": 1.5883910000000014,
+      "gas": 69546,
+      "hash": "0x5d55ea4da1a0e454a5fcb1cff0398df6b715ad0c0104e61a3e5caa9b61aeb8dd"
+    },
+    {
+      "group": "latency",
+      "op": "settle",
+      "rep": 10,
+      "size": 1,
+      "ms": 3.212745000000041,
+      "gas": 266248,
+      "hash": "0x255c8f39ca9af61336b013552db7af56b2dea191bb70fba63910feb9d1d8ff3a"
+    },
+    {
+      "group": "latency",
+      "op": "claim",
+      "rep": 10,
+      "size": 1,
+      "ms": 1.448090000000093,
+      "gas": 37305,
+      "hash": "0x14b664d45a914bd840d9d2c61dbfa02352959045ddae7f0230a21c17554b5767"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 3.8075810000000274,
+      "gas": 266248,
+      "hash": "0x40a86b9395bf9aa18d30896e264c09cb81b7cbaa26d486a2d611adef7c6e43a7"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 3.119625000000042,
+      "gas": 266260,
+      "hash": "0xe3122807de4a3e65d7489cda8e0f52b1847c43eb40ae5cac07b0e735c28f660e"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 5.052590000000009,
+      "gas": 266248,
+      "hash": "0x7b3c212a174f6985b0db460eea8305cf01192656fb867c65368017a18452937a"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 7.649812999999995,
+      "gas": 266236,
+      "hash": "0x3bf0b7b8229c67c4c56fe8770fb0c3b99368683e67ab434849b9afbd6f7517b8"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 3.4324159999998756,
+      "gas": 266260,
+      "hash": "0xe74f073cb01581f8c61aaee6ab2a4785026c287a5edd593342afebd18fa4ddf5"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 1,
+      "size": 5,
+      "ms": 23.09075400000006,
+      "gas": 562756,
+      "hash": "0x29cc72ca6fd15d7ff8029e3ac8f4290e5e1d622d0a7dbd89a9cf99d107e30cef"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 2,
+      "size": 5,
+      "ms": 7.3425009999998565,
+      "gas": 562792,
+      "hash": "0xcb746532bb7fa66045ceba12d364f4beb050d38dec464e6a685b42ab1aff2e19"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 3,
+      "size": 5,
+      "ms": 8.007812999999942,
+      "gas": 562744,
+      "hash": "0x458041263b69e88127889dfc4dd4a9f29bed3641447d0791231eebe4ab75ab0e"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 4,
+      "size": 5,
+      "ms": 9.779729000000088,
+      "gas": 562756,
+      "hash": "0x0dfd82fca2f294ad7ecc726b440d305ebb580b3ea1fc4ba42c63ced1d51bfec5"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 5,
+      "size": 5,
+      "ms": 7.794497000000092,
+      "gas": 562720,
+      "hash": "0x2e7e8518a7df9a35e8752d8cc45d1e5eb01e5e0a87723ad37f158b7387c544e7"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 1,
+      "size": 10,
+      "ms": 20.95638199999985,
+      "gas": 933494,
+      "hash": "0x52089e6bb49014054993e211127e2697bc3509c50492f6c1f878956b8c8ab84f"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 2,
+      "size": 10,
+      "ms": 20.56081199999994,
+      "gas": 933482,
+      "hash": "0xe1b4029eb908e2cffeb7a089d0b07d1ad82418f68a0c9b9c5478666841dffaf3"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 3,
+      "size": 10,
+      "ms": 16.072190999999975,
+      "gas": 933482,
+      "hash": "0x6e84209dea212c6e23d604447e6abaa8d1671a96a6c32a37447edca9e2dbea99"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 4,
+      "size": 10,
+      "ms": 18.066833000000088,
+      "gas": 933422,
+      "hash": "0xb49f29a2588cb78d2c50ec67ad7e9655c55de06452aa00cb02bc40b4c27798a0"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 5,
+      "size": 10,
+      "ms": 19.77157800000009,
+      "gas": 933470,
+      "hash": "0x9c4a78a41cec9cf6dfb2423ba08fe64a117470c44ca8f9e7c0de582cdc1d68d4"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 1,
+      "size": 20,
+      "ms": 52.19426000000021,
+      "gas": 1674729,
+      "hash": "0xe64b1c2f062e3c5beb29fd480fd99c50e119bb73ee0edf14c0a0595180ee454b"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 2,
+      "size": 20,
+      "ms": 42.47067900000002,
+      "gas": 1674777,
+      "hash": "0xe323399f904b822ec20e2db1cd11095b5dcfe2221dae891b1bf2ba0b5cc7c3a0"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 3,
+      "size": 20,
+      "ms": 32.85192199999983,
+      "gas": 1674693,
+      "hash": "0xdb8734cb8579880cf137e43b65be16cc7ddc9b9a757a3aee80245436c489a800"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 4,
+      "size": 20,
+      "ms": 53.45250300000043,
+      "gas": 1674777,
+      "hash": "0x65d9596d4ce031fd211364260c378b0715e12be1a49637079ae03baa38023bbd"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 5,
+      "size": 20,
+      "ms": 49.94696699999986,
+      "gas": 1674801,
+      "hash": "0xcb303234a066bf761f5192361cefc48d3ab54086509e8f1eaea833a6df6ff9af"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 1,
+      "size": 50,
+      "ms": 217.30367800000022,
+      "gas": 3900755,
+      "hash": "0x15addb8c8135b4ed775b322d1a9460a009f0238c4c2c3dcf07a65c822f964254"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 2,
+      "size": 50,
+      "ms": 68.03849799999989,
+      "gas": 3900887,
+      "hash": "0xcf552b26f3869520bdc84c93477072fc771dc4dad0db92ab490059e8dddd0ddc"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 3,
+      "size": 50,
+      "ms": 118.11533999999983,
+      "gas": 3900851,
+      "hash": "0xc404df0a07a17224fdcff7321410335bd749c1f999ccfddfc0dd3bd2acef22bd"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 4,
+      "size": 50,
+      "ms": 172.7470290000001,
+      "gas": 3900755,
+      "hash": "0xce556c0e6f0b35ca0c4f8deb302bb5b2dfe3e037d8e54645ae9aea6c0015dbe7"
+    },
+    {
+      "group": "batch",
+      "op": "settle",
+      "rep": 5,
+      "size": 50,
+      "ms": 100.44554500000004,
+      "gas": 3900791,
+      "hash": "0x48ffd05106627d513bf9b6e2afaafc2cf06911d11df910e5ed48609efc23feda"
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 4.061012000000119,
+      "gas": 266260,
+      "hash": "0x5462be29547b6ffe94d32f209e1f9f76bffbffe064643db09574456b39f5dda4",
+      "history": 0
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 15.475045999999566,
+      "gas": 266260,
+      "hash": "0x6a50715c15e11834305ad1e76f389bc6e935b0b4f68313482fd7c6aa75c7d36f",
+      "history": 0
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 3.1133159999999407,
+      "gas": 266212,
+      "hash": "0x596665d7784f7a20622e774fc54de3f2655c4ab5b439357065fae0e5863a136b",
+      "history": 0
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 3.279105999999956,
+      "gas": 266248,
+      "hash": "0x0fe2ff60ef44e1bec56105a8d5be5cdaf3f86af9bcf532044524867cbcace872",
+      "history": 0
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 3.7568840000003547,
+      "gas": 266260,
+      "hash": "0x7d2402bcc7c243811946a47458217a2d72f6cc67ccb6daa0f1e7d919ba85161f",
+      "history": 0
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 4.023846000000049,
+      "gas": 180544,
+      "hash": "0xf520b0c3699064a01a996b32ff435d0ed1483b793a8b716c2eb193498fc10d4c",
+      "history": 30
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 4.209929999999986,
+      "gas": 180568,
+      "hash": "0x4aee4e6f518c4e0448649fc9493cef4fd4d29f4e363f605ddad3a365a4521f05",
+      "history": 30
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 4.1799460000002,
+      "gas": 180556,
+      "hash": "0x04ebddf07eadac69e31fcb8dfe181d2be2eb4be30c2bc582a1921265f1eed049",
+      "history": 30
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 7.041863999999805,
+      "gas": 180556,
+      "hash": "0x6e068bd337e31f08776e3b90a5fe89254e0a1c75a7e6de11c3c567fde9bbd2d2",
+      "history": 30
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 3.8018019999999524,
+      "gas": 180544,
+      "hash": "0x716f587b77ccb28782550b806e19ebc72891ba1a789f2c236c8cfa6259c9ff7f",
+      "history": 30
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 3.5006640000001426,
+      "gas": 180545,
+      "hash": "0x25441c012857065d582a872a267607d21e399443cd9e640b082a036564c931cb",
+      "history": 100
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 5.627505000000383,
+      "gas": 180557,
+      "hash": "0x3e81bf84c2df30992a1c1b6d64b907350d8abe08ca645662d4d03e4a9d68508e",
+      "history": 100
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 4.039144000000306,
+      "gas": 180557,
+      "hash": "0x636896518f2aa9bd5d634304bdc7c3ddbb1a533c867339231972e71718c37e0e",
+      "history": 100
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 4.078559000000496,
+      "gas": 180557,
+      "hash": "0xf4641087e25cb99563f026382b4d827e00634297d70fee3b8cb6e770002dbf46",
+      "history": 100
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 3.659117000000151,
+      "gas": 180557,
+      "hash": "0x77cca7c1a7c9c97a4ab91681ff99d4d64037b80f3a10ef6d5c44e25057f7b3d9",
+      "history": 100
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 1,
+      "size": 1,
+      "ms": 4.01987999999983,
+      "gas": 180545,
+      "hash": "0x0bb5343cb0ccf5dc859cb2d0c9670ab8c3e975006bcf81dff6d410651467d0b3",
+      "history": 300
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 2,
+      "size": 1,
+      "ms": 3.725431999999273,
+      "gas": 180545,
+      "hash": "0xa3bcd5a75e703a9c27238906039ad8d55edd2bc6bd9cd3b269b2e01cab7e702c",
+      "history": 300
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 3,
+      "size": 1,
+      "ms": 14.772139000000607,
+      "gas": 180545,
+      "hash": "0x6c6c5269ae97ab15641ee84f3b2119f0b40660c62e560821df7118837c77620e",
+      "history": 300
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 4,
+      "size": 1,
+      "ms": 3.8983680000001186,
+      "gas": 180521,
+      "hash": "0x3ac0fa82a0f1a2db595d413143e6dc45683a8a3148f3101fe386a188efe1c04b",
+      "history": 300
+    },
+    {
+      "group": "history",
+      "op": "settle",
+      "rep": 5,
+      "size": 1,
+      "ms": 7.311765000000378,
+      "gas": 180533,
+      "hash": "0x53999bd204b1fec3e06bcced1aafbb9b0576f8370d38b87cf7a4cdd06862a790",
+      "history": 300
+    }
+  ],
+  "attacks": [
+    {
+      "name": "forged client",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "forged service",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "expired",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Expired()'"
+    },
+    {
+      "name": "replay",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Replay()'"
+    },
+    {
+      "name": "unauthorized relayer",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x82b42900)"
+    },
+    {
+      "name": "unauthorized oracle",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Unauthorized()'"
+    },
+    {
+      "name": "forged attestor",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "step over 10%",
+      "rep": 1,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'StepTooLarge()'"
+    },
+    {
+      "name": "forged client",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "forged service",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "expired",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Expired()'"
+    },
+    {
+      "name": "replay",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Replay()'"
+    },
+    {
+      "name": "unauthorized relayer",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x82b42900)"
+    },
+    {
+      "name": "unauthorized oracle",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Unauthorized()'"
+    },
+    {
+      "name": "forged attestor",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "step over 10%",
+      "rep": 2,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'StepTooLarge()'"
+    },
+    {
+      "name": "forged client",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "forged service",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "expired",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Expired()'"
+    },
+    {
+      "name": "replay",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Replay()'"
+    },
+    {
+      "name": "unauthorized relayer",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x82b42900)"
+    },
+    {
+      "name": "unauthorized oracle",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Unauthorized()'"
+    },
+    {
+      "name": "forged attestor",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "step over 10%",
+      "rep": 3,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'StepTooLarge()'"
+    },
+    {
+      "name": "forged client",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "forged service",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "expired",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Expired()'"
+    },
+    {
+      "name": "replay",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Replay()'"
+    },
+    {
+      "name": "unauthorized relayer",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x82b42900)"
+    },
+    {
+      "name": "unauthorized oracle",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Unauthorized()'"
+    },
+    {
+      "name": "forged attestor",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "step over 10%",
+      "rep": 4,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'StepTooLarge()'"
+    },
+    {
+      "name": "forged client",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "forged service",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "expired",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Expired()'"
+    },
+    {
+      "name": "replay",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Replay()'"
+    },
+    {
+      "name": "unauthorized relayer",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x82b42900)"
+    },
+    {
+      "name": "unauthorized oracle",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'Unauthorized()'"
+    },
+    {
+      "name": "forged attestor",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'InvalidSignature()'"
+    },
+    {
+      "name": "step over 10%",
+      "rep": 5,
+      "rejected": true,
+      "reason": "VM Exception while processing transaction: reverted with custom error 'StepTooLarge()'"
+    }
+  ],
+  "oracle": [
+    {
+      "i": 0,
+      "old": "1100000000000",
+      "price": "1155000000000",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "old": "1155000000000",
+      "price": "1097250000000",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "old": "1097250000000",
+      "price": "1152112500000",
+      "ok": true
+    },
+    {
+      "i": 3,
+      "old": "1152112500000",
+      "price": "1094506875000",
+      "ok": true
+    },
+    {
+      "i": 4,
+      "old": "1094506875000",
+      "price": "1149232218750",
+      "ok": true
+    },
+    {
+      "i": 5,
+      "old": "1149232218750",
+      "price": "1091770607812",
+      "ok": true
+    },
+    {
+      "i": 6,
+      "old": "1091770607812",
+      "price": "1146359138202",
+      "ok": true
+    },
+    {
+      "i": 7,
+      "old": "1146359138202",
+      "price": "1089041181291",
+      "ok": true
+    },
+    {
+      "i": 8,
+      "old": "1089041181291",
+      "price": "1143493240355",
+      "ok": true
+    },
+    {
+      "i": 9,
+      "old": "1143493240355",
+      "price": "1086318578337",
+      "ok": true
+    },
+    {
+      "i": 10,
+      "old": "1086318578337",
+      "price": "1140634507253",
+      "ok": true
+    },
+    {
+      "i": 11,
+      "old": "1140634507253",
+      "price": "1083602781890",
+      "ok": true
+    },
+    {
+      "i": 12,
+      "old": "1083602781890",
+      "price": "1137782920984",
+      "ok": true
+    },
+    {
+      "i": 13,
+      "old": "1137782920984",
+      "price": "1080893774934",
+      "ok": true
+    },
+    {
+      "i": 14,
+      "old": "1080893774934",
+      "price": "1134938463680",
+      "ok": true
+    },
+    {
+      "i": 15,
+      "old": "1134938463680",
+      "price": "1078191540496",
+      "ok": true
+    },
+    {
+      "i": 16,
+      "old": "1078191540496",
+      "price": "1132101117520",
+      "ok": true
+    },
+    {
+      "i": 17,
+      "old": "1132101117520",
+      "price": "1075496061644",
+      "ok": true
+    },
+    {
+      "i": 18,
+      "old": "1075496061644",
+      "price": "1129270864726",
+      "ok": true
+    },
+    {
+      "i": 19,
+      "old": "1129270864726",
+      "price": "1072807321489",
+      "ok": true
+    },
+    {
+      "i": 20,
+      "old": "1072807321489",
+      "price": "1126447687563",
+      "ok": true
+    },
+    {
+      "i": 21,
+      "old": "1126447687563",
+      "price": "1070125303184",
+      "ok": true
+    },
+    {
+      "i": 22,
+      "old": "1070125303184",
+      "price": "1123631568343",
+      "ok": true
+    },
+    {
+      "i": 23,
+      "old": "1123631568343",
+      "price": "1067449989925",
+      "ok": true
+    },
+    {
+      "i": 24,
+      "old": "1067449989925",
+      "price": "1120822489421",
+      "ok": true
+    },
+    {
+      "i": 25,
+      "old": "1120822489421",
+      "price": "1064781364949",
+      "ok": true
+    },
+    {
+      "i": 26,
+      "old": "1064781364949",
+      "price": "1118020433196",
+      "ok": true
+    },
+    {
+      "i": 27,
+      "old": "1118020433196",
+      "price": "1062119411536",
+      "ok": true
+    },
+    {
+      "i": 28,
+      "old": "1062119411536",
+      "price": "1115225382112",
+      "ok": true
+    },
+    {
+      "i": 29,
+      "old": "1115225382112",
+      "price": "1059464113006",
+      "ok": true
+    },
+    {
+      "i": 30,
+      "old": "1059464113006",
+      "price": "1112437318656",
+      "ok": true
+    },
+    {
+      "i": 31,
+      "old": "1112437318656",
+      "price": "1056815452723",
+      "ok": true
+    },
+    {
+      "i": 32,
+      "old": "1056815452723",
+      "price": "1109656225359",
+      "ok": true
+    },
+    {
+      "i": 33,
+      "old": "1109656225359",
+      "price": "1054173414091",
+      "ok": true
+    },
+    {
+      "i": 34,
+      "old": "1054173414091",
+      "price": "1106882084795",
+      "ok": true
+    },
+    {
+      "i": 35,
+      "old": "1106882084795",
+      "price": "1051537980555",
+      "ok": true
+    },
+    {
+      "i": 36,
+      "old": "1051537980555",
+      "price": "1104114879582",
+      "ok": true
+    },
+    {
+      "i": 37,
+      "old": "1104114879582",
+      "price": "1048909135602",
+      "ok": true
+    },
+    {
+      "i": 38,
+      "old": "1048909135602",
+      "price": "1101354592382",
+      "ok": true
+    },
+    {
+      "i": 39,
+      "old": "1101354592382",
+      "price": "1046286862762",
+      "ok": true
+    },
+    {
+      "i": 40,
+      "old": "1046286862762",
+      "price": "1098601205900",
+      "ok": true
+    },
+    {
+      "i": 41,
+      "old": "1098601205900",
+      "price": "1043671145605",
+      "ok": true
+    },
+    {
+      "i": 42,
+      "old": "1043671145605",
+      "price": "1095854702885",
+      "ok": true
+    },
+    {
+      "i": 43,
+      "old": "1095854702885",
+      "price": "1041061967740",
+      "ok": true
+    },
+    {
+      "i": 44,
+      "old": "1041061967740",
+      "price": "1093115066127",
+      "ok": true
+    },
+    {
+      "i": 45,
+      "old": "1093115066127",
+      "price": "1038459312820",
+      "ok": true
+    },
+    {
+      "i": 46,
+      "old": "1038459312820",
+      "price": "1090382278461",
+      "ok": true
+    },
+    {
+      "i": 47,
+      "old": "1090382278461",
+      "price": "1035863164537",
+      "ok": true
+    },
+    {
+      "i": 48,
+      "old": "1035863164537",
+      "price": "1087656322763",
+      "ok": true
+    },
+    {
+      "i": 49,
+      "old": "1087656322763",
+      "price": "1033273506624",
+      "ok": true
+    },
+    {
+      "i": 50,
+      "old": "1033273506624",
+      "price": "1084937181955",
+      "ok": true
+    },
+    {
+      "i": 51,
+      "old": "1084937181955",
+      "price": "1030690322857",
+      "ok": true
+    },
+    {
+      "i": 52,
+      "old": "1030690322857",
+      "price": "1082224838999",
+      "ok": true
+    },
+    {
+      "i": 53,
+      "old": "1082224838999",
+      "price": "1028113597049",
+      "ok": true
+    },
+    {
+      "i": 54,
+      "old": "1028113597049",
+      "price": "1079519276901",
+      "ok": true
+    },
+    {
+      "i": 55,
+      "old": "1079519276901",
+      "price": "1025543313055",
+      "ok": true
+    },
+    {
+      "i": 56,
+      "old": "1025543313055",
+      "price": "1076820478707",
+      "ok": true
+    },
+    {
+      "i": 57,
+      "old": "1076820478707",
+      "price": "1022979454771",
+      "ok": true
+    },
+    {
+      "i": 58,
+      "old": "1022979454771",
+      "price": "1074128427509",
+      "ok": true
+    },
+    {
+      "i": 59,
+      "old": "1074128427509",
+      "price": "1020422006133",
+      "ok": true
+    },
+    {
+      "i": 60,
+      "old": "1020422006133",
+      "price": "1071443106439",
+      "ok": true
+    },
+    {
+      "i": 61,
+      "old": "1071443106439",
+      "price": "1017870951117",
+      "ok": true
+    },
+    {
+      "i": 62,
+      "old": "1017870951117",
+      "price": "1068764498672",
+      "ok": true
+    },
+    {
+      "i": 63,
+      "old": "1068764498672",
+      "price": "1015326273738",
+      "ok": true
+    },
+    {
+      "i": 64,
+      "old": "1015326273738",
+      "price": "1066092587424",
+      "ok": true
+    },
+    {
+      "i": 65,
+      "old": "1066092587424",
+      "price": "1012787958052",
+      "ok": true
+    },
+    {
+      "i": 66,
+      "old": "1012787958052",
+      "price": "1063427355954",
+      "ok": true
+    },
+    {
+      "i": 67,
+      "old": "1063427355954",
+      "price": "1010255988156",
+      "ok": true
+    },
+    {
+      "i": 68,
+      "old": "1010255988156",
+      "price": "1060768787563",
+      "ok": true
+    },
+    {
+      "i": 69,
+      "old": "1060768787563",
+      "price": "1007730348184",
+      "ok": true
+    },
+    {
+      "i": 70,
+      "old": "1007730348184",
+      "price": "1058116865593",
+      "ok": true
+    },
+    {
+      "i": 71,
+      "old": "1058116865593",
+      "price": "1005211022313",
+      "ok": true
+    },
+    {
+      "i": 72,
+      "old": "1005211022313",
+      "price": "1055471573428",
+      "ok": true
+    },
+    {
+      "i": 73,
+      "old": "1055471573428",
+      "price": "1002697994756",
+      "ok": true
+    },
+    {
+      "i": 74,
+      "old": "1002697994756",
+      "price": "1052832894493",
+      "ok": true
+    },
+    {
+      "i": 75,
+      "old": "1052832894493",
+      "price": "1000191249768",
+      "ok": true
+    },
+    {
+      "i": 76,
+      "old": "1000191249768",
+      "price": "1050200812256",
+      "ok": true
+    },
+    {
+      "i": 77,
+      "old": "1050200812256",
+      "price": "997690771643",
+      "ok": true
+    },
+    {
+      "i": 78,
+      "old": "997690771643",
+      "price": "1047575310225",
+      "ok": true
+    },
+    {
+      "i": 79,
+      "old": "1047575310225",
+      "price": "995196544713",
+      "ok": true
+    },
+    {
+      "i": 80,
+      "old": "995196544713",
+      "price": "1044956371948",
+      "ok": true
+    },
+    {
+      "i": 81,
+      "old": "1044956371948",
+      "price": "992708553350",
+      "ok": true
+    },
+    {
+      "i": 82,
+      "old": "992708553350",
+      "price": "1042343981017",
+      "ok": true
+    },
+    {
+      "i": 83,
+      "old": "1042343981017",
+      "price": "990226781966",
+      "ok": true
+    },
+    {
+      "i": 84,
+      "old": "990226781966",
+      "price": "1039738121064",
+      "ok": true
+    },
+    {
+      "i": 85,
+      "old": "1039738121064",
+      "price": "987751215010",
+      "ok": true
+    },
+    {
+      "i": 86,
+      "old": "987751215010",
+      "price": "1037138775760",
+      "ok": true
+    },
+    {
+      "i": 87,
+      "old": "1037138775760",
+      "price": "985281836972",
+      "ok": true
+    },
+    {
+      "i": 88,
+      "old": "985281836972",
+      "price": "1034545928820",
+      "ok": true
+    },
+    {
+      "i": 89,
+      "old": "1034545928820",
+      "price": "982818632379",
+      "ok": true
+    },
+    {
+      "i": 90,
+      "old": "982818632379",
+      "price": "1031959563997",
+      "ok": true
+    },
+    {
+      "i": 91,
+      "old": "1031959563997",
+      "price": "980361585797",
+      "ok": true
+    },
+    {
+      "i": 92,
+      "old": "980361585797",
+      "price": "1029379665086",
+      "ok": true
+    },
+    {
+      "i": 93,
+      "old": "1029379665086",
+      "price": "977910681831",
+      "ok": true
+    },
+    {
+      "i": 94,
+      "old": "977910681831",
+      "price": "1026806215922",
+      "ok": true
+    },
+    {
+      "i": 95,
+      "old": "1026806215922",
+      "price": "975465905125",
+      "ok": true
+    },
+    {
+      "i": 96,
+      "old": "975465905125",
+      "price": "1024239200381",
+      "ok": true
+    },
+    {
+      "i": 97,
+      "old": "1024239200381",
+      "price": "973027240361",
+      "ok": true
+    },
+    {
+      "i": 98,
+      "old": "973027240361",
+      "price": "1021678602379",
+      "ok": true
+    },
+    {
+      "i": 99,
+      "old": "1021678602379",
+      "price": "970594672260",
+      "ok": true
+    }
+  ],
+  "recovery": [
+    {
+      "rep": 1,
+      "count": 30,
+      "expected": 30,
+      "ms": 6.067447000001266,
+      "match": true
+    },
+    {
+      "rep": 2,
+      "count": 30,
+      "expected": 30,
+      "ms": 7.704054999998334,
+      "match": true
+    },
+    {
+      "rep": 3,
+      "count": 30,
+      "expected": 30,
+      "ms": 5.868742999999085,
+      "match": true
+    },
+    {
+      "rep": 4,
+      "count": 30,
+      "expected": 30,
+      "ms": 5.409412000000884,
+      "match": true
+    },
+    {
+      "rep": 5,
+      "count": 30,
+      "expected": 30,
+      "ms": 6.609898000002431,
+      "match": true
+    }
+  ],
+  "versions": [
+    {
+      "name": "Ridge",
+      "demand": 154,
+      "inputHash": "0x37807ed2d6f04c6f681cacc6653d459fe18ce9b1a09a967639de5bf7cb957c48",
+      "modelVersion": "0xcc3594c696ad4473027befbf18d189c6459a75ec49b0aa9af6059432135ffdae",
+      "epoch": "499409",
+      "hash": "0x0075ea360d74fa1105a3ff55cec40549736c118c86b17b3644b63de712e4ae31"
+    },
+    {
+      "name": "HGB",
+      "demand": 169,
+      "inputHash": "0x37807ed2d6f04c6f681cacc6653d459fe18ce9b1a09a967639de5bf7cb957c48",
+      "modelVersion": "0x08dfb76861d29cd2730e8274fc14f1c73c1fd9033fc79885745ecf4f92ff86dd",
+      "epoch": "499410",
+      "hash": "0x45236f30077e3c4af5c8ab241d7340467fd57cee5149c8590b87f80831654bb0"
+    }
+  ],
+  "balance": "995000000000000"
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "rep": 1,
+    "name": "model unavailable",
+    "status": 400,
+    "auditBefore": 0,
+    "auditAfter": 0,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 1,
+    "name": "missing blob",
+    "status": 404,
+    "auditPreserved": true,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 2,
+    "name": "model unavailable",
+    "status": 400,
+    "auditBefore": 1,
+    "auditAfter": 1,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 2,
+    "name": "missing blob",
+    "status": 404,
+    "auditPreserved": true,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 3,
+    "name": "model unavailable",
+    "status": 400,
+    "auditBefore": 2,
+    "auditAfter": 2,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 3,
+    "name": "missing blob",
+    "status": 404,
+    "auditPreserved": true,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 4,
+    "name": "model unavailable",
+    "status": 400,
+    "auditBefore": 3,
+    "auditAfter": 3,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 4,
+    "name": "missing blob",
+    "status": 404,
+    "auditPreserved": true,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 5,
+    "name": "model unavailable",
+    "status": 400,
+    "auditBefore": 4,
+    "auditAfter": 4,
+    "recoveryStatus": 200,
+    "valid": true
+  },
+  {
+    "rep": 5,
+    "name": "missing blob",
+    "status": 404,
+    "auditPreserved": true,
+    "recoveryStatus": 200,
+    "valid": true
+  }
+]

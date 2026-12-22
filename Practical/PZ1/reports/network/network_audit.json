@@ -1,0 +1,45 @@
+{
+  "audit_timestamp_ns": 1797965737273237400,
+  "summary": {
+    "all_online": true,
+    "all_valid": true,
+    "synchronized": true,
+    "checked_nodes": 3,
+    "online_nodes": 3
+  },
+  "nodes": [
+    {
+      "port": 8001,
+      "url": "http://127.0.0.1:8001",
+      "online": true,
+      "valid": true,
+      "height": 2,
+      "cumulative_work": 32,
+      "tip_hash": "0bdb09b8f8b006c5d9dd02e748fca70e358f3cced45a05d82ddaba5914f7ba0a",
+      "peers": 1,
+      "error": null
+    },
+    {
+      "port": 8002,
+      "url": "http://127.0.0.1:8002",
+      "online": true,
+      "valid": true,
+      "height": 2,
+      "cumulative_work": 32,
+      "tip_hash": "0bdb09b8f8b006c5d9dd02e748fca70e358f3cced45a05d82ddaba5914f7ba0a",
+      "peers": 0,
+      "error": null
+    },
+    {
+      "port": 8003,
+      "url": "http://127.0.0.1:8003",
+      "online": true,
+      "valid": true,
+      "height": 2,
+      "cumulative_work": 32,
+      "tip_hash": "0bdb09b8f8b006c5d9dd02e748fca70e358f3cced45a05d82ddaba5914f7ba0a",
+      "peers": 1,
+      "error": null
+    }
+  ]
+}

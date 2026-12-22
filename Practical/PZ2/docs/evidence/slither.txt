@@ -1,0 +1,22 @@
+
+Detector: timestamp
+ServiceEscrow.createDeal(address,uint256,uint256,string) (contracts/ServiceEscrow.sol#137-202) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadline <= block.timestamp (contracts/ServiceEscrow.sol#151)
+ServiceEscrow.markDelivered(uint256) (contracts/ServiceEscrow.sol#205-226) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= deal.deadline (contracts/ServiceEscrow.sol#218)
+ServiceEscrow.refundExpired(uint256) (contracts/ServiceEscrow.sol#252-272) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < deal.deadline (contracts/ServiceEscrow.sol#261)
+ServiceEscrow.completeAfterReview(uint256) (contracts/ServiceEscrow.sol#275-295) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < deal.reviewDeadline (contracts/ServiceEscrow.sol#284)
+ServiceEscrow.openDispute(uint256) (contracts/ServiceEscrow.sol#298-321) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= deal.reviewDeadline (contracts/ServiceEscrow.sol#314)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+. analyzed (56 contracts with 102 detectors), 5 result(s) found
+'forge clean' running (wd: /home/drmak/Blockchain/PZ2)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /home/drmak/Blockchain/PZ2)

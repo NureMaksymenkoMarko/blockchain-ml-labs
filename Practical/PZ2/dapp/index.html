@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escrow — безпечна оплата послуг</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Escrow</h1>
+    <p>Безпечна оплата послуг</p>
+  </div>
+  <div class="controls">
+    <select id="network">
+      <option value="31337">Локальна мережа</option>
+      <option value="11155111">Sepolia</option>
+    </select>
+    <button id="switch">Змінити мережу</button>
+    <button id="connect">Підключити MetaMask</button>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Гаманець</h2>
+    <p id="account">Не підключено</p>
+    <p id="balance">Баланс: —</p>
+    <p id="reputation">Репутація: —</p>
+    <p id="role">Ролі: —</p>
+    <div class="controls">
+      <button id="register">Зареєструватися</button>
+      <button id="withdraw">Отримати виплату</button>
+      <button id="refresh">Оновити</button>
+    </div>
+    <p id="pending">Доступно до виплати: —</p>
+    <p id="status" role="status">Підключіть гаманець.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Нова угода</h2>
+    <label>Адреса виконавця
+      <input id="provider" placeholder="0x...">
+    </label>
+    <label>Сума, EPT
+      <input id="amount" type="number" min="0" value="100">
+    </label>
+    <label>Термін виконання, год
+      <input id="hours" type="number" min="1" value="24">
+    </label>
+    <label>Опис послуги
+      <textarea id="description" maxlength="256"></textarea>
+    </label>
+    <div class="controls">
+      <button id="approve">Дозволити депозит</button>
+      <button id="create">Створити угоду</button>
+    </div>
+  </section>
+
+  <section class="panel" id="admin" hidden>
+    <h2>Адміністрування</h2>
+    <p id="paused"></p>
+    <div class="controls">
+      <button id="pause">Призупинити нові угоди</button>
+      <button id="unpause">Поновити роботу</button>
+    </div>
+    <label>Отримувач токенів
+      <input id="recipient" placeholder="0x...">
+    </label>
+    <label>Кількість EPT
+      <input id="mintAmount" type="number" value="1000" min="0">
+    </label>
+    <button id="mint">Випустити токени</button>
+  </section>
+
+  <section class="panel">
+    <h2>Угоди</h2>
+    <div id="deals">Підключіть гаманець</div>
+    <div class="controls">
+      <button id="prev">Попередня сторінка</button>
+      <button id="next">Наступна сторінка</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Історія операцій</h2>
+    <p id="indexStatus"></p>
+    <div id="history"></div>
+  </section>
+</main>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

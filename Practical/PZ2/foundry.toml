@@ -1,0 +1,13 @@
+[profile.default]
+src = "contracts"
+test = "test"
+out = "forge-out"
+cache_path = "forge-cache"
+libs = ["node_modules"]
+solc = "0.8.39"
+evm_version = "osaka"
+optimizer = false
+remappings = [
+    "forge-std/=node_modules/forge-std/src/",
+    "@openzeppelin/=node_modules/@openzeppelin/"
+]

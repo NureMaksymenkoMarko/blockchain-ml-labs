@@ -1,0 +1,118 @@
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 2 tests for contracts/SecurityAttack.t.sol:SecurityAttackTest
+[PASS] test_AttackFailsOnSecureContract() (gas: 645108)
+[PASS] test_AttackSucceedsOnVulnerableContract() (gas: 585480)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 4.33ms (2.15ms CPU time)
+
+Ran 9 tests for contracts/PaymentAndReputation.t.sol:PaymentTokenTest
+[PASS] test_ApproveAndTransferFrom() (gas: 220733)
+[PASS] test_InitialState() (gas: 63713)
+[PASS] test_Mint() (gas: 96862)
+[PASS] test_MintZeroAddressRejected() (gas: 33209)
+[PASS] test_MintZeroAmountRejected() (gas: 35542)
+[PASS] test_MinterRoleRevocation() (gas: 202260)
+[PASS] test_Transfer() (gas: 160000)
+[PASS] test_UnauthorizedMintRejected() (gas: 44900)
+[PASS] test_ZeroAdminRejected() (gas: 342059)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 6.38ms (3.86ms CPU time)
+
+Ran 54 tests for contracts/ServiceEscrow.t.sol:ServiceEscrowTest
+[PASS] test_CompleteAfterReview() (gas: 483944)
+[PASS] test_ConfirmCompletion() (gas: 470328)
+[PASS] test_ConfirmationBeforeDeliveryRejected() (gas: 288363)
+[PASS] test_CreateDeal() (gas: 363235)
+[PASS] test_CustomerArbiterConflictRejected() (gas: 451123)
+[PASS] test_CustomerOpensDispute() (gas: 376013)
+[PASS] test_DealNotFound() (gas: 15452)
+[PASS] test_DeliveryAtDeadlineRejected() (gas: 319355)
+[PASS] test_DeliveryBeforeDeadline() (gas: 365023)
+[PASS] test_DisputeBeforeDeliveryRejected() (gas: 288432)
+[PASS] test_DoubleWithdrawalRejected() (gas: 508233)
+[PASS] test_EarlyRefundRejected() (gas: 316710)
+[PASS] test_EarlyReviewCompletionRejected() (gas: 376338)
+[PASS] test_EmptyDescriptionRejected() (gas: 44832)
+[PASS] test_EmptyPage() (gas: 9760)
+[PASS] test_EmptyWithdrawalRejected() (gas: 39772)
+[PASS] test_InitialConfiguration() (gas: 51749)
+[PASS] test_InvalidAdminRejected() (gas: 643842)
+[PASS] test_InvalidArbiterRejected() (gas: 641706)
+[PASS] test_InvalidDeadlineRejected() (gas: 44783)
+[PASS] test_InvalidRegistryRejected() (gas: 641727)
+[PASS] test_InvalidShareRejected() (gas: 392559)
+[PASS] test_InvalidTokenRejected() (gas: 641654)
+[PASS] test_LateDisputeRejected() (gas: 381059)
+[PASS] test_LongDescriptionRejected() (gas: 46490)
+[PASS] test_MarkDelivered() (gas: 336873)
+[PASS] test_OversizedPageRejected() (gas: 11718)
+[PASS] test_Pagination() (gas: 517325)
+[PASS] test_PauseAndUnpause() (gas: 378299)
+[PASS] test_ProviderArbiterConflictRejected() (gas: 453284)
+[PASS] test_ProviderOpensDispute() (gas: 404469)
+[PASS] test_RefundDeliveredDealRejected() (gas: 345264)
+[PASS] test_RefundExpired() (gas: 440962)
+[PASS] test_RepeatedDeliveryRejected() (gas: 346076)
+[PASS] test_ResolutionWithoutDisputeRejected() (gas: 353272)
+[PASS] test_ResolveDisputeFullPayment() (gas: 481614)
+[PASS] test_ResolveDisputeFullRefund() (gas: 481587)
+[PASS] test_ResolveDisputeSplit() (gas: 548680)
+[PASS] test_ReviewCompletionBeforeDeliveryRejected() (gas: 285525)
+[PASS] test_SelfDealRejected() (gas: 42982)
+[PASS] test_StrangerDisputeRejected() (gas: 350027)
+[PASS] test_UnauthorizedConfirmationRejected() (gas: 345769)
+[PASS] test_UnauthorizedDeliveryRejected() (gas: 286161)
+[PASS] test_UnauthorizedPauseRejected() (gas: 43221)
+[PASS] test_UnauthorizedResolutionRejected() (gas: 391442)
+[PASS] test_UnexpectedDepositRejected() (gas: 4337537)
+[PASS] test_UnregisteredCustomerRejected() (gas: 52062)
+[PASS] test_UnregisteredProviderRejected() (gas: 55715)
+[PASS] test_Withdraw() (gas: 507275)
+[PASS] test_WithdrawalDuringPause() (gas: 531565)
+[PASS] test_ZeroAmountRejected() (gas: 45045)
+[PASS] test_ZeroPageSizeRejected() (gas: 11683)
+[PASS] test_ZeroProviderRejected() (gas: 42520)
+[PASS] test_ZeroReviewPeriodRejected() (gas: 644483)
+Suite result: ok. 54 passed; 0 failed; 0 skipped; finished in 6.69ms (37.01ms CPU time)
+
+Ran 17 tests for contracts/PaymentAndReputation.t.sol:ReputationRegistryTest
+[PASS] test_CompletedOutcome() (gas: 118219)
+[PASS] test_DuplicateOutcomeRejected() (gas: 115331)
+[PASS] test_DuplicateRegistrationRejected() (gas: 34515)
+[PASS] test_EmptyPage() (gas: 9809)
+[PASS] test_InitialReputation() (gas: 23840)
+[PASS] test_OversizedPageRejected() (gas: 11745)
+[PASS] test_Pagination() (gas: 31164)
+[PASS] test_RefundedOutcome() (gas: 99760)
+[PASS] test_Registration() (gas: 96811)
+[PASS] test_ResolvedOutcome() (gas: 99763)
+[PASS] test_SameParticipantsRejected() (gas: 39561)
+[PASS] test_UnauthorizedOutcomeRejected() (gas: 50121)
+[PASS] test_UnregisteredCustomerRejected() (gas: 44690)
+[PASS] test_UnregisteredProviderRejected() (gas: 46913)
+[PASS] test_UnregisteredReputationRejected() (gas: 16318)
+[PASS] test_ZeroAdminRejected() (gas: 332503)
+[PASS] test_ZeroPageSizeRejected() (gas: 11754)
+Suite result: ok. 17 passed; 0 failed; 0 skipped; finished in 6.96ms (4.71ms CPU time)
+
+Ran 3 tests for contracts/Counter.t.sol:CounterTest
+[PASS] testFuzz_Inc(uint8) (runs: 256, μ: 1180076, ~: 279521)
+[PASS] test_IncByZero() (gas: 30233)
+[PASS] test_InitialValue() (gas: 7836)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 35.07ms (34.97ms CPU time)
+
+Ran 5 test suites in 58.39ms (59.44ms CPU time): 85 tests passed, 0 failed, 0 skipped (85 total tests)
+
+╭----------------------------------+-------------------+-------------------+-----------------+-----------------╮
+| File                             | % Lines           | % Statements      | % Branches      | % Funcs         |
++==============================================================================================================+
+| contracts/PaymentToken.sol       | 100.00% (11/11)   | 100.00% (9/9)     | 100.00% (3/3)   | 100.00% (2/2)   |
+|----------------------------------+-------------------+-------------------+-----------------+-----------------|
+| contracts/ReputationRegistry.sol | 100.00% (50/50)   | 100.00% (46/46)   | 100.00% (14/14) | 100.00% (8/8)   |
+|----------------------------------+-------------------+-------------------+-----------------+-----------------|
+| contracts/ServiceEscrow.sol      | 100.00% (134/134) | 100.00% (136/136) | 100.00% (31/31) | 100.00% (15/15) |
+|----------------------------------+-------------------+-------------------+-----------------+-----------------|
+| Total                            | 100.00% (195/195) | 100.00% (191/191) | 100.00% (48/48) | 100.00% (25/25) |
+╰----------------------------------+-------------------+-------------------+-----------------+-----------------╯
+Wrote LCOV report.

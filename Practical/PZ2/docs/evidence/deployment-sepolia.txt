@@ -1,0 +1,12 @@
+
+{
+  "chainId": 11155111,
+  "deploymentBlock": 12356167,
+  "admin": "0xb906D9c50e254473e36eE04C5AF8774BABB081d7",
+  "arbiter": "0xb906D9c50e254473e36eE04C5AF8774BABB081d7",
+  "reviewPeriod": 172800,
+  "token": "0x100Cf8Da138D73E0FD5d2b8f478d25aC1c8E08e3",
+  "registry": "0xb2AD49d45521171c45643E5f45e5bdA2F2a6caff",
+  "escrow": "0x6c14740F6a8E27eF763afDc9cee230A9E270315E"
+}
+Deployment completed
